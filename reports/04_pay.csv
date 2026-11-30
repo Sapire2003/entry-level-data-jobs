@@ -1,0 +1,11 @@
+family,level,postings,pct_with_pay,median_low_end,median_high_end
+Analytics engineer,Not senior,20,50.0,116000.0,159125.0
+Analytics engineer,Senior,36,86.1,155800.0,231000.0
+Business analyst,Not senior,7,42.9,72622.0,108167.0
+Business analyst,Senior,6,66.7,106000.0,153316.0
+Data analyst,Not senior,51,45.1,85000.0,160100.0
+Data analyst,Senior,68,61.8,140862.5,200000.0
+Data scientist,Not senior,81,64.2,155500.0,213500.0
+Data scientist,Senior,224,82.1,170000.0,250000.0
+Product analyst,Not senior,6,33.3,90000.0,112000.0
+Product analyst,Senior,14,50.0,132000.0,195102.0

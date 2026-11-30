@@ -1,0 +1,58 @@
+skill,level,postings,pct_of_postings,pct_required
+SQL,Not senior,134,81.2,81.2
+Python,Not senior,118,71.5,71.5
+statistics,Not senior,82,49.7,49.7
+ETL pipelines,Not senior,65,39.4,39.4
+LLMs or AI tools,Not senior,56,33.9,33.9
+machine learning,Not senior,51,30.9,30.9
+data visualization,Not senior,48,29.1,29.1
+A/B testing,Not senior,44,26.7,26.7
+Tableau,Not senior,40,24.2,24.2
+data modeling,Not senior,39,23.6,23.6
+dbt,Not senior,34,20.6,20.6
+Looker,Not senior,33,20.0,20.0
+R,Not senior,30,18.2,18.2
+Spark,Not senior,26,15.8,15.8
+Airflow,Not senior,24,14.5,14.5
+Snowflake,Not senior,21,12.7,12.7
+Excel,Not senior,21,12.7,12.7
+BigQuery,Not senior,19,11.5,11.5
+Git,Not senior,18,10.9,10.9
+Databricks,Not senior,14,8.5,8.5
+AWS,Not senior,13,7.9,7.9
+Redshift,Not senior,11,6.7,6.7
+GCP,Not senior,10,6.1,6.1
+Power BI,Not senior,9,5.5,5.5
+Azure,Not senior,7,4.2,4.2
+Hex,Not senior,7,4.2,4.2
+Google Sheets,Not senior,6,3.6,3.6
+Scala or Java,Not senior,4,2.4,2.4
+SQL,Senior,286,82.2,82.2
+Python,Senior,277,79.6,79.6
+statistics,Senior,223,64.1,64.1
+A/B testing,Senior,162,46.6,46.6
+machine learning,Senior,160,46.0,46.0
+ETL pipelines,Senior,152,43.7,43.7
+LLMs or AI tools,Senior,150,43.1,43.1
+data modeling,Senior,94,27.0,27.0
+dbt,Senior,89,25.6,25.6
+R,Senior,83,23.9,23.9
+Snowflake,Senior,79,22.7,22.7
+data visualization,Senior,78,22.4,22.4
+Looker,Senior,63,18.1,18.1
+Spark,Senior,62,17.8,17.8
+Databricks,Senior,62,17.8,17.8
+Tableau,Senior,59,17.0,17.0
+BigQuery,Senior,51,14.7,14.7
+Airflow,Senior,47,13.5,13.5
+AWS,Senior,35,10.1,10.1
+Git,Senior,34,9.8,9.8
+Excel,Senior,27,7.8,7.8
+GCP,Senior,23,6.6,6.6
+Redshift,Senior,18,5.2,5.2
+Azure,Senior,16,4.6,4.6
+Power BI,Senior,14,4.0,4.0
+Hex,Senior,13,3.7,3.7
+Scala or Java,Senior,8,2.3,2.3
+Google Sheets,Senior,7,2.0,2.0
+SAS,Senior,2,0.6,0.6

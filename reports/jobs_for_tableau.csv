@@ -1,0 +1,514 @@
+id,company,title,title_level,first_seen,last_seen,family,is_senior,level_stated,min_years,degree_min,degree_or_experience_ok,salary_min,salary_max,work_arrangement,asks_for_ai_tools
+ashby:apollo:d991e7e2-4e88-45c6-af1e-79c21bf4f27a,Apollo,Senior Data Scientist - Product,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,,,not_stated,False
+ashby:appfolio:0ed55ed2-12d8-4137-b14e-63146f2094d3,AppFolio,"Manager, Applied Data Science",senior,2026-11-19,2026-11-19,Data scientist,True,,,bachelors,,167200,209000,hybrid,True
+ashby:appfolio:2af46548-d02b-4057-865d-d9bca3e049c7,AppFolio,Sr. Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,6,not_stated,,138400,173000,hybrid,True
+ashby:appfolio:64565a0e-9635-4f88-b44d-737bba0b8431,AppFolio,Sr. Marketing Data Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,,bachelors,,104000,130000,hybrid,True
+ashby:betterup:72ad3a02-6d5c-47b5-9eae-1a39040f0bf9,BetterUp,Senior Analytics Engineer,senior,2026-11-19,2026-11-19,Analytics engineer,True,,5,not_stated,,158000,220000,hybrid,True
+ashby:character:df95a7a5-87ca-4f51-85fd-4bb595a47a55,Character,"Staff Data Scientist, Monetization",senior,2026-11-19,2026-11-19,Data scientist,True,,7,not_stated,,250000,300000,not_stated,False
+ashby:classpass:50b31fba-4fff-47e8-9e0c-643b4147b8d5,ClassPass,Data Scientist III,senior,2026-11-19,2026-11-19,Data scientist,True,,3,not_stated,,,,not_stated,False
+ashby:classpass:b1cb4502-cf0e-4fd2-839f-2beac29e941a,ClassPass,Marketing Analytics Manager,senior,2026-11-19,2026-11-19,Data analyst,True,,3,not_stated,,,,not_stated,False
+ashby:cohere:9845c80d-95ba-4769-94a7-62408d73d603,Cohere,"Data Annotation Specialist, Data Science",unspecified,2026-11-19,2026-11-19,Data scientist,False,,3,not_stated,,,,remote,True
+ashby:crusoe:a47eea20-0f86-4d60-ab86-4e4f9ad9abc7,Crusoe,"Senior Director, Analytics & Data Science",senior,2026-11-19,2026-11-19,Data scientist,True,,,masters,,310000,355000,not_stated,True
+ashby:crusoe:a977aa96-1c7e-48e8-883b-19a1f59e9b2d,Crusoe,"Senior Data Scientist, Research Engineer",senior,2026-11-19,2026-11-19,Data scientist,True,,,masters,,166000,200000,not_stated,False
+ashby:crusoe:ef99c43f-8aef-495c-84e7-36663cd73369,Crusoe,"Data Scientist, Analytics",unspecified,2026-11-19,2026-11-19,Data scientist,False,,,not_stated,,136850,161000,not_stated,True
+ashby:envoy:86524493-6c53-4dc3-8c82-b590adefd354,Envoy,"Senior Data Analyst, Marketing",senior,2026-11-19,2026-11-19,Data analyst,True,,,not_stated,,165000,190000,onsite,True
+ashby:goodrx:157ba8f4-4614-4aa5-8447-e753860944f9,GoodRx,"Sr. Analyst, Pricing Analytics",senior,2026-11-19,2026-11-19,Data analyst,True,,5,not_stated,,89000,179000,not_stated,False
+ashby:handshake:11625d7a-36cc-48b9-808a-ae020c0bf535,Handshake,"Senior Data Analyst, Finance and Payments",senior,2026-11-19,2026-11-19,Data analyst,True,,3,not_stated,,120000,150000,remote,False
+ashby:harvey:1321b20d-d6f8-4bdb-b2de-ec33c0948b53,Harvey,"Data Scientist, Product",unspecified,2026-11-19,2026-11-19,Data scientist,False,,5,not_stated,,155000,260000,not_stated,False
+ashby:harvey:754bb046-a622-40dd-8416-0af87f1f0301,Harvey,"Senior Analytics Engineer, Product",senior,2026-11-19,2026-11-19,Analytics engineer,True,,5,not_stated,,155800,233600,not_stated,True
+ashby:harvey:cf7b6b62-44c6-40ae-ac94-7f903370dcd5,Harvey,"Senior Analytics Engineer, Finance",senior,2026-11-19,2026-11-19,Analytics engineer,True,,5,not_stated,,155000,235000,not_stated,True
+ashby:harvey:e69f2050-b4c0-4fbb-9852-2c60d2adbb45,Harvey,CX Data Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,2,not_stated,,112000,168000,not_stated,False
+ashby:harvey:ecfc45be-fc15-4c16-a419-509c998b6c80,Harvey,CX Data Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,2,not_stated,,112000,168000,not_stated,False
+ashby:harvey:f8857e81-4062-4669-a7e3-7b73b114979b,Harvey,CX Data Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,2,not_stated,,112000,168000,not_stated,False
+ashby:headway:307f5c55-2e9d-44c0-85e8-3cdfe09e0bb6,Headway,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,180000,225000,not_stated,True
+ashby:headway:560d7685-82a5-4c5b-b17d-ff79c94258fe,Headway,"Senior Manager, Data Science - Provider Growth Product",senior,2026-11-19,2026-11-19,Data scientist,True,,3,not_stated,,212000,265000,not_stated,False
+ashby:headway:6c392811-80da-44cb-a54e-630914cdb6da,Headway,"Staff Data Scientist, SEO & AEO",senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,212000,265000,not_stated,True
+ashby:headway:df7c40e9-a84f-4d15-87b9-844bbde7a3a4,Headway,"Senior Manager, Data Science - Provider Experience",senior,2026-11-19,2026-11-19,Data scientist,True,,3,not_stated,,212000,265000,not_stated,False
+ashby:hopper:00393593-765a-44d7-8787-3226e40e1470,Hopper,Senior Data Scientist- Travel Tech,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,150000,180000,remote,True
+ashby:hopper:2dc571c8-1e34-46be-8f94-351358555a05,Hopper,Senior Data Scientist- Travel Tech,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,160000,210000,remote,True
+ashby:hopper:8b3a31e4-634a-46f8-a0f4-6e9722565088,Hopper,Scientifique de données principal(e)// Senior Data Scientist- Travel Tech,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,150000,180000,remote,True
+ashby:ibotta:1158bd4f-e948-47df-b7ac-128668b34148,Ibotta,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,5,bachelors,,144000,165000,hybrid,False
+ashby:ibotta:2b2bab30-cfe7-43fe-87f0-dbb9171744fa,Ibotta,"Manager, Data Science",senior,2026-11-19,2026-11-19,Data scientist,True,,2,bachelors,,158000,185000,hybrid,False
+ashby:ibotta:59321e0c-878e-4b79-bfe8-fef04bb61640,Ibotta,Staff Decision Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,7,bachelors,,128000,151000,hybrid,False
+ashby:ibotta:6f090c2c-821c-4659-8ef5-6baf15e5ceee,Ibotta,"Principal Decision Scientist, Strategic Partner Analytics",senior,2026-11-19,2026-11-19,Data scientist,True,,10,bachelors,,159000,190000,hybrid,False
+ashby:ibotta:b048fefb-c2f3-4ff2-b5e4-45245a309cce,Ibotta,"Data Scientist, Strategic Partner Analytics",unspecified,2026-11-19,2026-11-19,Data scientist,False,,2,bachelors,,110000,130000,hybrid,False
+ashby:ibotta:c5d671ae-7a60-40c2-8f7e-92abdbd2f3c9,Ibotta,"Principal Decision Scientist, Client Analytics",senior,2026-11-19,2026-11-19,Data scientist,True,,10,bachelors,,159000,190000,hybrid,False
+ashby:ibotta:cd82234a-baf9-4fd6-be63-0d268621fa93,Ibotta,"Decision Scientist, Strategic Partner and Marketing Analytics",unspecified,2026-11-19,2026-11-19,Data scientist,False,,3,bachelors,,89000,101000,hybrid,False
+ashby:ibotta:d1ad9f8d-564a-4859-8e8c-fa2c05485627,Ibotta,Analytics Engineer,unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,3,bachelors,,113000,132000,hybrid,True
+ashby:insitro:ec4a278a-dd78-4e9c-a203-87e3e2f59e60,Insitro,"Senior Data Scientist, CompBio",senior,2026-11-19,2026-11-19,Data scientist,True,,3,phd,,183000,194000,hybrid,False
+ashby:iterable:479d7130-1148-4452-9abd-9da4ab871ba4,Iterable,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,6,not_stated,,,,remote,False
+ashby:jobber:8f77d17e-203e-46c1-b06a-42b7005b94d2,Jobber,"Staff Data Scientist, Applied ML",senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,145900,197400,not_stated,True
+ashby:kayak:0c1aad83-c097-4464-ad6b-2cfc46c2cc3c,KAYAK,Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,,not_stated,,,,not_stated,False
+ashby:kayak:60af0252-2e24-4cc7-a9b1-b9c121488cde,KAYAK,"Manager, Data Science Marketing",senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,160000,200000,not_stated,True
+ashby:kayak:6e8784bc-9e9b-4958-b8a4-2bca2beec7f7,KAYAK,"Data Science Manager, Ads",senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,165000,200000,not_stated,False
+ashby:kayak:b50015a4-b1c0-4220-b098-f752cfec826c,KAYAK,Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,,not_stated,,,,not_stated,False
+ashby:lemonade:db4cc9bb-e4c3-4b1a-b287-0d52d99a248c,Lemonade,Sr. Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,3,bachelors,,185000,205000,not_stated,False
+ashby:linear:f272fc4a-91a7-4dcf-9cb5-3600ebaf14e1,Linear,Analytics Engineer,unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,8,not_stated,,180000,220000,remote,True
+ashby:nerdwallet:1a41337b-cb23-42eb-8df9-ced7b2fb613e,NerdWallet,Senior Data Scientist (Applied ML),senior,2026-11-19,2026-11-19,Data scientist,True,,5,bachelors,,136000,252000,remote,False
+ashby:nerdwallet:bf483296-90a1-4025-a938-749d6aadcd5c,NerdWallet,Senior Data Scientist (Applied ML) - Canada,senior,2026-11-19,2026-11-19,Data scientist,True,,5,bachelors,,161000,243000,remote,False
+ashby:openai:082f4d82-499f-4150-892f-0b0d1105fffe,OpenAI,"Data Scientist, FinEng",unspecified,2026-11-19,2026-11-19,Data scientist,False,,10,not_stated,,293000,515000,hybrid,False
+ashby:openai:0ca02747-5c97-432b-95c5-4b9099bce992,OpenAI,Machine Learning Data Scientist - Consumer Forecasting,unspecified,2026-11-19,2026-11-19,Data scientist,False,,7,phd,,347000,445000,hybrid,False
+ashby:openai:1eb32675-b1a0-4c0a-9b57-19ceab07e9e0,OpenAI,"Data Scientist, Ads Demand",unspecified,2026-11-19,2026-11-19,Data scientist,False,,7,not_stated,,293000,515000,not_stated,False
+ashby:openai:1f148786-2e00-472a-96b9-0b29015980e1,OpenAI,"Product Data Scientist - Youth, Families and Learning",unspecified,2026-11-19,2026-11-19,Data scientist,False,,,not_stated,,401000,510000,not_stated,True
+ashby:openai:3ac187b2-dd75-4acd-b285-51ae6e603dbd,OpenAI,"Data Scientist, Real Estate & Workplace",unspecified,2026-11-19,2026-11-19,Data scientist,False,,,not_stated,,266000,385000,not_stated,False
+ashby:openai:5ceff3dd-3503-4ea0-9ade-eeb36b29f14e,OpenAI,"Data Scientist, Analytics Enablement",unspecified,2026-11-19,2026-11-19,Data scientist,False,,,not_stated,,347000,385000,not_stated,False
+ashby:openai:5dce6671-9aa8-4c49-b263-b175a2a927f8,OpenAI,"Applied Data Scientist, Personalization & Machine Learning",unspecified,2026-11-19,2026-11-19,Data scientist,False,,,not_stated,,347000,445000,not_stated,False
+ashby:openai:90c711dc-5f50-46e3-a5ab-82359a56d683,OpenAI,"Data Scientist, Safety",unspecified,2026-11-19,2026-11-19,Data scientist,False,,,not_stated,,265000,380000,not_stated,False
+ashby:openai:961d2951-ff59-494f-971e-fe25414c234c,OpenAI,"Head of Data Science, Strategic Finance",senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,459000,536000,onsite,False
+ashby:openai:b82699a2-5819-4276-a402-fd88f56f9246,OpenAI,"Data Scientist, Cloud Distribution & Growth",unspecified,2026-11-19,2026-11-19,Data scientist,False,,,not_stated,,347000,445000,not_stated,False
+ashby:openai:bd1ac97f-20f9-4727-9f92-7064035a416f,OpenAI,"Data Scientist, Preparedness",unspecified,2026-11-19,2026-11-19,Data scientist,False,,,not_stated,,265000,380000,not_stated,False
+ashby:openai:e90a44a7-fc2e-49bf-aec4-d43b9e3d8e92,OpenAI,"Data Scientist, Core Experimentation",unspecified,2026-11-19,2026-11-19,Data scientist,False,,,not_stated,,293000,385000,hybrid,True
+ashby:openai:f5dfd3aa-3bf6-49e2-b780-0da281a21533,OpenAI,"Data Scientist, SMB Ads Growth",unspecified,2026-11-19,2026-11-19,Data scientist,False,,5,not_stated,,293000,515000,not_stated,True
+ashby:perplexity:71abd198-5a69-4837-aa59-df8eeb9e02eb,Perplexity,Member of Data Staff (Analytics Engineer),senior,2026-11-19,2026-11-19,Analytics engineer,True,,6,not_stated,,175000,330000,not_stated,False
+ashby:perplexity:d680e788-14d3-43f6-8ce8-5df486ca32d0,Perplexity,Member of Data Staff (Data Scientist),senior,2026-11-19,2026-11-19,Data scientist,True,,6,not_stated,,175000,330000,not_stated,True
+ashby:plaid:361c4725-ab72-4895-a3aa-9b642f4927a9,Plaid,Staff Data Scientist - Fraud,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,207600,306600,not_stated,False
+ashby:plaid:55eacfa6-71e0-42ac-8788-04dc1e5fd694,Plaid,Data Science Manager - Fraud,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,216000,329400,not_stated,False
+ashby:plaid:98c030bd-a72d-4045-87aa-b8ff7d0d43fb,Plaid,Senior Analytics Engineer,senior,2026-11-19,2026-11-19,Analytics engineer,True,,5,bachelors,,157200,214800,not_stated,True
+ashby:plaid:9d8a139c-8f99-4049-b7bd-8de693820d7b,Plaid,Data Scientist - Credit (Retros),unspecified,2026-11-19,2026-11-19,Data scientist,False,,2,not_stated,,176400,226800,not_stated,False
+ashby:plaid:c85370cf-7391-4307-9757-42f2ee25b98a,Plaid,Senior Data Scientist - Embedded Insights,senior,2026-11-19,2026-11-19,Data scientist,True,,6,bachelors,,190800,262800,not_stated,False
+ashby:pleo:6896e33f-b8ee-420d-b321-67df9219b9a1,Pleo,Analytics Engineer,unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,,not_stated,,,,hybrid,True
+ashby:pleo:f7088170-f17d-4eb1-b6e8-cb947d2bb769,Pleo,Staff Analytics Engineer,senior,2026-11-19,2026-11-19,Analytics engineer,True,,,not_stated,,,,not_stated,True
+ashby:propel:21faa4f1-6fff-4f93-8c6b-ced611e4e533,Propel,Product Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,,not_stated,,140000,180000,remote,True
+ashby:ramp:aa5512b1-d973-4d74-9d10-d56446ecf803,Ramp,"Data Scientist, Finance",unspecified,2026-11-19,2026-11-19,Data scientist,False,,3,not_stated,,137120,297330,onsite,False
+ashby:ramp:e577622f-6657-4e53-8941-b3a774b04448,Ramp,Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,4,not_stated,,137120,297330,onsite,False
+ashby:sardine:e6764411-1740-4ce1-8a9a-79ad459082ea,Sardine,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,7,not_stated,,170000,210000,remote,False
+ashby:skydio:cc977b9c-bc2c-45f3-b7ae-ced7503737df,Skydio,"Senior Data Analyst, Analytics",senior,2026-11-19,2026-11-19,Data analyst,True,,2,bachelors,,130000,175000,not_stated,False
+ashby:snowflake:117e5dc0-6191-43f2-8e05-863d405da289,Snowflake,"Senior Manager, Product Data Science",senior,2026-11-19,2026-11-19,Data scientist,True,,5,masters,,227000,326600,not_stated,True
+ashby:snowflake:4557ced6-d472-45c7-ab02-15c2024e8936,Snowflake,Business Intelligence Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,1,not_stated,,142438,150150,not_stated,True
+ashby:snowflake:517c85f9-9b37-4510-a969-978671021376,Snowflake,"Senior Director, Analytics Engineering, Data Analytics & AI",senior,2026-11-19,2026-11-19,Analytics engineer,True,,10,not_stated,,292000,383250,onsite,True
+ashby:snowflake:b9b85c1d-0760-4e28-9dfe-41724c8335a1,Snowflake,Senior Data Scientist - Product,senior,2026-11-19,2026-11-19,Data scientist,True,,8,phd,,168000,220500,not_stated,False
+ashby:socure:05533c4e-1c59-4ae8-b12c-6acad3757a77,Socure,"Data Scientist II, Fraud & Risk",senior,2026-11-19,2026-11-19,Data scientist,True,,2,bachelors,,140000,170000,not_stated,True
+ashby:socure:095be3e2-8fbc-49c6-84cb-1d765d0a8576,Socure,"Data Scientist II, Client Analysis",senior,2026-11-19,2026-11-19,Data scientist,True,,2,not_stated,,150000,185000,remote,True
+ashby:socure:188b635a-5534-4e1b-bdaf-1e6dfea86aad,Socure,"Staff Data Scientist, Watchlist",senior,2026-11-19,2026-11-19,Data scientist,True,,7,masters,,191000,230000,not_stated,True
+ashby:socure:2d652fb5-55b0-42d0-a75d-dd7511721441,Socure,Staff Data Scientist - Fraud & Risk,senior,2026-11-19,2026-11-19,Data scientist,True,,8,not_stated,,191000,230000,not_stated,True
+ashby:socure:37ee4c0c-2b5b-4fc0-a485-f921c40a7861,Socure,Staff Data Scientist - Digital Intelligence,senior,2026-11-19,2026-11-19,Data scientist,True,,12,not_stated,,210000,250000,not_stated,False
+ashby:socure:5337e747-bc84-4c2d-8f5e-042cf64bc80e,Socure,Data Scientist ll - RiskOS,unspecified,2026-11-19,2026-11-19,Data scientist,False,,3,bachelors,,140000,170000,not_stated,True
+ashby:socure:5ee37ea6-a36a-472c-90a9-73067f6d6dac,Socure,"Data Scientist II - Big Data R&D, Identity Graph & Deceased Monitoring",senior,2026-11-19,2026-11-19,Data scientist,True,,1,not_stated,,140000,170000,not_stated,False
+ashby:socure:620b7759-fee1-41f4-ba74-592c1d063e55,Socure,"Staff Data Scientist, DocV",senior,2026-11-19,2026-11-19,Data scientist,True,,10,bachelors,,191000,230000,not_stated,True
+ashby:socure:819e4f69-3262-4a51-9237-ce93af394840,Socure,"Senior Data Scientist - Digital Intelligence, Device Signals",senior,2026-11-19,2026-11-19,Data scientist,True,,6,not_stated,,150000,185000,not_stated,False
+ashby:socure:ab418664-d561-4939-b490-f54886b4dc04,Socure,"Head of Data Science, Compliance Products",senior,2026-11-19,2026-11-19,Data scientist,True,,10,phd,,250000,300000,not_stated,False
+ashby:socure:ab44e053-e58c-4e11-bf63-cdb27778c3d9,Socure,Staff Data Scientist - Fraud & Risk,senior,2026-11-19,2026-11-19,Data scientist,True,,8,not_stated,,191000,230000,not_stated,True
+ashby:socure:b381b846-64df-48ac-9b37-c939255f1e90,Socure,"Head of Data Science, Identity Graph",senior,2026-11-19,2026-11-19,Data scientist,True,,10,phd,,250000,300000,not_stated,False
+ashby:socure:e0da1919-2b9d-4b07-820b-4daa0f8f3309,Socure,Data Scientist ll - Digital Intelligence,unspecified,2026-11-19,2026-11-19,Data scientist,False,,5,bachelors,,140000,170000,not_stated,False
+ashby:suno:11036f7e-adf7-45ef-baf4-e4c3c334039d,Suno,"Senior Data Scientist, Content + Social",senior,2026-11-19,2026-11-19,Data scientist,True,,5,not_stated,,220000,320000,onsite,False
+ashby:suno:5444295f-78b1-490e-a9a1-f93120d06f77,Suno,"Senior / Staff Data Scientist, Growth Monetization",senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,220000,320000,onsite,False
+ashby:suno:7b81d3fa-8a84-4d3a-b681-a6b06974e01e,Suno,"Senior / Staff Data Scientist, Growth Product",senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,220000,320000,onsite,False
+ashby:suno:f99ae445-cfc9-440b-8b81-046bf071d2d7,Suno,"Staff Data Scientist, Mobile Consumer Create",senior,2026-11-19,2026-11-19,Data scientist,True,,6,not_stated,,220000,320000,onsite,True
+ashby:teamworks:04a58306-fe35-40eb-a59d-cac677c5f23e,Teamworks,Data Scientist II (Soccer),senior,2026-11-19,2026-11-19,Data scientist,True,,3,not_stated,,145000,145000,not_stated,False
+ashby:temporal:5d1cf6ea-c2c4-491a-b19a-ab95767c0d4b,Temporal,Senior Analytics Engineer,senior,2026-11-19,2026-11-19,Analytics engineer,True,,,not_stated,,137600,220000,not_stated,False
+ashby:temporal:8d2a0d16-0610-4337-93d0-243adcc4e4be,Temporal,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,137600,220000,not_stated,False
+ashby:thumbtack:0b760f61-107f-4464-9913-30752fde85a9,Thumbtack,"Data Scientist II, Marketing",senior,2026-11-19,2026-11-19,Data scientist,True,,3,bachelors,,168300,217800,not_stated,True
+ashby:thumbtack:41a2b5a1-eff3-4a32-9e5f-e51f7e7856e8,Thumbtack,"Data Scientist II, Marketing",senior,2026-11-19,2026-11-19,Data scientist,True,,3,bachelors,,167500,255200,not_stated,True
+ashby:thumbtack:5c82c34a-9cbc-4073-99fc-bacfc2ef8853,Thumbtack,"Sr. Data Scientist, Business Analytics",senior,2026-11-19,2026-11-19,Data scientist,True,,6,not_stated,,168300,217800,not_stated,True
+ashby:thumbtack:b9c0ff3d-e1a5-43f7-975d-b8e4495fb17b,Thumbtack,"Sr. Data Scientist, Business Analytics",senior,2026-11-19,2026-11-19,Data scientist,True,,6,not_stated,,167500,255200,not_stated,True
+ashby:virtahealth:299542f8-4476-448d-883d-df8bbff5e252,Virta Health,"Data Analyst, Commercial Analytics",unspecified,2026-11-19,2026-11-19,Data analyst,False,,3,masters,,96000,138500,remote,False
+ashby:virtahealth:714ee3dd-46f5-425a-b19b-a92d948a069b,Virta Health,Senior Analytics Engineer,senior,2026-11-19,2026-11-19,Analytics engineer,True,,5,masters,,161500,209000,remote,False
+ashby:wealthsimple:5ad17d9a-fb95-4978-a26f-8382e5a4a892,Wealthsimple,"Senior Data Scientist, Banking Data",senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,151200,189000,hybrid,False
+ashby:wealthsimple:5fd80e67-350e-42ae-a329-4af4b77d2c72,Wealthsimple,"Senior Data Scientist, Growth Data",senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,151000,189000,hybrid,False
+ashby:wealthsimple:6f8ab2cd-3426-4e9e-bc53-2b5534a29601,Wealthsimple,"Sr Data Scientist, Finance, Brokerage & Market Risk",senior,2026-11-19,2026-11-19,Data scientist,True,,5,not_stated,,151000,189000,hybrid,False
+ashby:wealthsimple:7b8be733-8b6d-4135-b694-1574d02c4dc1,Wealthsimple,"Data Scientist, Sales",unspecified,2026-11-19,2026-11-19,Data scientist,False,,2,not_stated,,123200,154000,hybrid,False
+ashby:wealthsimple:efe37181-9bd8-432a-9b23-1e7c3a214faa,Wealthsimple,"Senior Data Scientist, People Analytics",senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,151000,189000,hybrid,True
+ashby:whoop:412ef632-7883-4100-bb3c-501accf1fcf0,WHOOP,"Senior Business Analyst, Hardware",senior,2026-11-19,2026-11-19,Business analyst,True,,,not_stated,,100000,155000,not_stated,True
+ashby:xero:1a833c39-6e00-4467-bd66-027eb286e9ed,Xero,Data Science Manager,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,140000,190000,hybrid,False
+greenhouse:adyen:7842667,Adyen,Financial Risk Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,1,not_stated,,,,remote,False
+greenhouse:adyen:8098410,Adyen,Senior CDD Risk Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,6,not_stated,,,,remote,False
+greenhouse:adyen:8160354,Adyen,Senior Optimization Data Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,10,not_stated,,154000,200000,onsite,False
+greenhouse:adyen:8243156,Adyen,Senior Credit Risk Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,5,not_stated,,,,hybrid,False
+greenhouse:adyen:8269079,Adyen,"CDD Risk Analyst, Event Driven Reviews",unspecified,2026-11-19,2026-11-19,Data analyst,False,,4,not_stated,,85000,110000,onsite,False
+greenhouse:adyen:8274233,Adyen,"Senior CDD Risk Analyst, Reviews",senior,2026-11-19,2026-11-19,Data analyst,True,,6,not_stated,,,,remote,False
+greenhouse:adyen:8278827,Adyen,"CDD Risk Analyst, Customer Onboarding",unspecified,2026-11-19,2026-11-19,Data analyst,False,,3,not_stated,,,,remote,False
+greenhouse:adyen:8285367,Adyen,"Senior CDD Risk Analyst, Direct Customer Onboarding",senior,2026-11-19,2026-11-19,Data analyst,True,,6,not_stated,,,,remote,False
+greenhouse:adyen:8331933,Adyen,"Senior CDD Risk Analyst, Direct Customer Onboarding",senior,2026-11-19,2026-11-19,Data analyst,True,,6,not_stated,,100000,154000,onsite,False
+greenhouse:airbnb:7107054,Airbnb,"Senior Staff Data Scientist, Guest & Host Marketplace AI",senior,2026-11-19,2026-11-19,Data scientist,True,,9,masters,,224000,280000,remote,True
+greenhouse:airbnb:7662244,Airbnb,"Senior Data Scientist, Guest & Host",senior,2026-11-19,2026-11-19,Data scientist,True,,2,bachelors,,179000,210000,remote,True
+greenhouse:airbnb:7705262,Airbnb,"Staff Data Scientist, Marketplace Intelligence and Forecasting",senior,2026-11-19,2026-11-19,Data scientist,True,,9,not_stated,,200000,242000,remote,True
+greenhouse:airbnb:8301515,Airbnb,"Senior Data Scientist, People Analytics & Research",senior,2026-11-19,2026-11-19,Data scientist,True,,5,masters,,180000,210000,remote,True
+greenhouse:airbnb:8394151,Airbnb,"Senior Data Scientist, Trust (ML/Algo)",senior,2026-11-19,2026-11-19,Data scientist,True,,5,masters,,179000,210000,remote,True
+greenhouse:anthropic:5116820008,Anthropic,"Tech Lead Manager, Developer Platform Product Data Scientist",senior,2026-11-19,2026-11-19,Data scientist,True,,,bachelors,,460000,460000,hybrid,True
+greenhouse:anthropic:5161402008,Anthropic,"Data Scientist, Growth",unspecified,2026-11-19,2026-11-19,Data scientist,False,,,bachelors,,285000,380000,hybrid,True
+greenhouse:anthropic:5182605008,Anthropic,"Data Scientist, Product",unspecified,2026-11-19,2026-11-19,Data scientist,False,,7,bachelors,,285000,380000,hybrid,False
+greenhouse:anthropic:5184585008,Anthropic,"Data Science, Finance & Strategy",unspecified,2026-11-19,2026-11-19,Data scientist,False,,,bachelors,,270000,345000,hybrid,True
+greenhouse:anthropic:5196852008,Anthropic,"Data Scientist, GTM",unspecified,2026-11-19,2026-11-19,Data scientist,False,,5,bachelors,,285000,380000,hybrid,False
+greenhouse:anthropic:5209196008,Anthropic,"Data Scientist, Safeguards",unspecified,2026-11-19,2026-11-19,Data scientist,False,,3,bachelors,,285000,380000,hybrid,False
+greenhouse:anthropic:5434145008,Anthropic,"Marketing Analytics Lead, Enterprise Marketing",senior,2026-11-19,2026-11-19,Data analyst,True,,,bachelors,,255000,320000,hybrid,False
+greenhouse:anthropic:5464493008,Anthropic,"Tech Lead Manager, Claude Code Data Scientist",senior,2026-11-19,2026-11-19,Data scientist,True,,,bachelors,,460000,460000,hybrid,True
+greenhouse:anthropic:5467893008,Anthropic,"Machine Learning Data Scientist, Forecasting Platform",unspecified,2026-11-19,2026-11-19,Data scientist,False,,6,bachelors,,270000,345000,hybrid,True
+greenhouse:anthropic:5478799008,Anthropic,"Tech Lead Manager, Growth Data Science",senior,2026-11-19,2026-11-19,Data scientist,True,,,bachelors,,460000,460000,hybrid,True
+greenhouse:apolloio:5813870004,Apollo.io,Senior Data Scientist - Product,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,140000,200000,not_stated,False
+greenhouse:applovin:4705263006,AppLovin,Data Scientist – Analytics,unspecified,2026-11-19,2026-11-19,Data scientist,False,,0,bachelors,,156000,234000,not_stated,False
+greenhouse:applovin:4705264006,AppLovin,Measurement Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,,not_stated,,98000,148000,not_stated,False
+greenhouse:asana:6352958,Asana,Senior Product Data Scientist (Analyst),senior,2026-11-19,2026-11-19,Data scientist,True,,7,bachelors,,,,hybrid,True
+greenhouse:asana:8275149,Asana,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,4,not_stated,,,,hybrid,True
+greenhouse:asana:8282814,Asana,Senior Analytics Engineer,senior,2026-11-19,2026-11-19,Analytics engineer,True,,,not_stated,,106000,120000,hybrid,True
+greenhouse:attentive:4308475009,Attentive,"Manager,  Data Science",senior,2026-11-19,2026-11-19,Data scientist,True,,3,bachelors,,320000,380000,hybrid,False
+greenhouse:attentive:4463318009,Attentive,Senior People Insights Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,4,not_stated,,100000,125000,hybrid,False
+greenhouse:axios:8164656,Axios,Salesforce Business Analyst,unspecified,2026-11-19,2026-11-19,Business analyst,False,,1,not_stated,,65000,75000,remote,True
+greenhouse:axon:7893985003,Axon,Implementation Business Analyst II,senior,2026-11-19,2026-11-19,Business analyst,True,,2,bachelors,,78975,151632,remote,False
+greenhouse:axon:7902827003,Axon,Senior Data Scientist - Product Intelligence Analytics,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,123750,198000,hybrid,True
+greenhouse:axon:8043977003,Axon,Business Analyst I,entry,2026-11-19,2026-11-19,Business analyst,False,,,bachelors,,72622,121248,hybrid,False
+greenhouse:axon:8057401003,Axon,Data Analytics Support Engineer,unspecified,2026-11-19,2026-11-19,Data analyst,False,,3,bachelors,,,,remote,True
+greenhouse:betterment:8041552,Betterment,Sr. Fraud Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,3,not_stated,,135000,160000,hybrid,False
+greenhouse:billcom:6204385004,BILL,Senior Product Data Analyst - AP & Network Analytics,senior,2026-11-19,2026-11-19,Data analyst,True,,,not_stated,,107800,151800,remote,True
+greenhouse:billcom:6223028004,BILL,Credit Risk Strategy Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,3,not_stated,,95800,135000,remote,True
+greenhouse:billcom:6228374004,BILL,Senior Product Data Analyst - Payments & Financial Services,senior,2026-11-19,2026-11-19,Data analyst,True,,,not_stated,,107800,151800,remote,True
+greenhouse:block:5025529008,Block,"Senior Data Scientist, First Line Risk",senior,2026-11-19,2026-11-19,Data scientist,True,,7,bachelors,,168300,297000,remote,True
+greenhouse:block:5369959008,Block,Business Intelligence Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,5,bachelors,,108200,202800,remote,True
+greenhouse:block:5424561008,Block,"Senior Analytics Engineer, AI & DX Analytics",senior,2026-11-19,2026-11-19,Analytics engineer,True,,,not_stated,,139000,245400,remote,True
+greenhouse:block:5434325008,Block,"Senior Analytics Engineer, AI & DX Analytics",senior,2026-11-19,2026-11-19,Analytics engineer,True,,,not_stated,,139000,245400,remote,True
+greenhouse:block:5439140008,Block,Business Intelligence Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,5,bachelors,,108200,202800,remote,True
+greenhouse:block:5477220008,Block,"Staff Data Scientist, Credit Policy (Square Financial Services)",senior,2026-11-19,2026-11-19,Data scientist,True,,3,bachelors,,168300,297000,remote,True
+greenhouse:bloomreach:7529865,Bloomreach,Senior Data Scientist - Personalization & Predictions,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,,,remote,True
+greenhouse:bloomreach:7529866,Bloomreach,Senior Data Scientist - Personalization & Predictions,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,,,remote,True
+greenhouse:brex:8735070002,Brex,"Data Scientist II, Applied ML",senior,2026-11-19,2026-11-19,Data scientist,True,,2,phd,,,,not_stated,False
+greenhouse:brex:8783482002,Brex,"Data Scientist II, Applied ML",senior,2026-11-19,2026-11-19,Data scientist,True,,2,phd,,152000,190000,not_stated,False
+greenhouse:c3iot:8175783002,C3 AI,Data Scientist (Federal),unspecified,2026-11-19,2026-11-19,Data scientist,False,,,bachelors,,136000,183000,onsite,True
+greenhouse:c3iot:8604789002,C3 AI,Data Scientist / Senior Data Scientist (London),senior,2026-11-19,2026-11-19,Data scientist,True,,,phd,,,,onsite,True
+greenhouse:c3iot:8610437002,C3 AI,Data Scientist - Defence,unspecified,2026-11-19,2026-11-19,Data scientist,False,,,phd,,,,onsite,True
+greenhouse:c3iot:8751111002,C3 AI,Data Scientist/Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,,phd,,136000,183000,onsite,True
+greenhouse:calm:8941877002,Calm,Senior Data Scientist -  Retention & Lifecycle,senior,2026-11-19,2026-11-19,Data scientist,True,,2,not_stated,,172200,225000,not_stated,False
+greenhouse:carvana:8394417,Carvana,"Analyst, Product and Strategy",unspecified,2026-11-19,2026-11-19,Data analyst,False,,1,bachelors,,,,onsite,False
+greenhouse:chime:8612037002,Chime,"Senior Data Scientist, Lending",senior,2026-11-19,2026-11-19,Data scientist,True,,4,not_stated,,133000,185000,hybrid,True
+greenhouse:chime:8788322002,Chime,"Lead Data Scientist, Credit Risk",senior,2026-11-19,2026-11-19,Data scientist,True,,4,masters,,152000,210000,hybrid,False
+greenhouse:chime:8882465002,Chime,"Staff Data Scientist, Marketing Analytics",senior,2026-11-19,2026-11-19,Data scientist,True,,8,bachelors,,152000,210000,hybrid,True
+greenhouse:chime:8904126002,Chime,"Data Scientist, Dispute Risk",unspecified,2026-11-19,2026-11-19,Data scientist,False,,2,bachelors,,109000,150000,hybrid,False
+greenhouse:chime:8941673002,Chime,"Staff Data Scientist, Product Marketing",senior,2026-11-19,2026-11-19,Data scientist,True,,,bachelors,,152000,210000,hybrid,True
+greenhouse:cloudflare:8109620,Cloudflare,Data Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,2,bachelors,,,,not_stated,False
+greenhouse:cloudflare:8175615,Cloudflare,"Principal Data Scientist, Detection",senior,2026-11-19,2026-11-19,Data scientist,True,,8,not_stated,,215000,225000,not_stated,False
+greenhouse:cloudflare:8275927,Cloudflare,Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,5,bachelors,,,,not_stated,True
+greenhouse:cloverhealth:7848974,Clover Health,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,2,not_stated,,176900,230000,remote,False
+greenhouse:cloverhealth:7985986,Clover Health,"Data Analyst, Clinical Data Effectiveness",unspecified,2026-11-19,2026-11-19,Data analyst,False,,5,not_stated,,,,remote,False
+greenhouse:coinbase:8047150,Coinbase,Staff Analytics Engineer,senior,2026-11-19,2026-11-19,Analytics engineer,True,,,not_stated,,207485,244100,remote,True
+greenhouse:coinbase:8083051,Coinbase,"Staff Applied Data Scientist, Pricing",senior,2026-11-19,2026-11-19,Data scientist,True,,8,masters,,207485,244100,remote,True
+greenhouse:coinbase:8131356,Coinbase,Clearing Risk Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,1,not_stated,,95030,111800,remote,True
+greenhouse:coinbase:8147917,Coinbase,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,3,bachelors,,181545,191100,remote,True
+greenhouse:coinbase:8206668,Coinbase,"Senior Data Scientist, Product",senior,2026-11-19,2026-11-19,Data scientist,True,,3,bachelors,,,,remote,True
+greenhouse:coinbase:8250032,Coinbase,"Finance & Strategy Analyst, Product",unspecified,2026-11-19,2026-11-19,Data analyst,False,,2,not_stated,,130900,154000,remote,True
+greenhouse:coinbase:8346266,Coinbase,"Senior Risk Analyst, Payments Risk Operations",senior,2026-11-19,2026-11-19,Data analyst,True,,,not_stated,,180370,212200,remote,True
+greenhouse:coursera:6226190004,Coursera,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,6,bachelors,,,,not_stated,True
+greenhouse:databricks:5507088002,Databricks,Staff Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,,masters,,192000,260000,not_stated,False
+greenhouse:databricks:5634684002,Databricks,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,,bachelors,,123200,218000,not_stated,False
+greenhouse:databricks:7069793002,Databricks,Staff Data Scientist - Infrastructure,senior,2026-11-19,2026-11-19,Data scientist,True,,,masters,,192000,260000,not_stated,False
+greenhouse:databricks:7641390002,Databricks,"Senior Manager, Infrastructure Data Science",senior,2026-11-19,2026-11-19,Data scientist,True,,5,masters,,228600,314250,not_stated,False
+greenhouse:databricks:7734812002,Databricks,"Senior Manager, Infrastructure Data Science",senior,2026-11-19,2026-11-19,Data scientist,True,,5,masters,,228600,314250,not_stated,False
+greenhouse:databricks:8178287002,Databricks,Staff Data Scientist - Trust and Safety,senior,2026-11-19,2026-11-19,Data scientist,True,,,masters,,192000,260000,not_stated,False
+greenhouse:datadog:8128810,Datadog,"Manager, Internal Product Analytics",senior,2026-11-19,2026-11-19,Product analyst,True,,,not_stated,,160000,200000,hybrid,True
+greenhouse:discord:8652853002,Discord,"Staff Data Scientist, Causal Inference & Experimentation",senior,2026-11-19,2026-11-19,Data scientist,True,,4,phd,,248000,310000,not_stated,True
+greenhouse:doximity:8222144,Doximity,Commercial Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,4,not_stated,,119333,172800,remote,True
+greenhouse:doximity:8262005,Doximity,Business Intelligence Analyst (Contractor),unspecified,2026-11-19,2026-11-19,Data analyst,False,,,not_stated,,,,remote,True
+greenhouse:dropbox:8356282,Dropbox,"Director, Data Science & Engineering, Finance",senior,2026-11-19,2026-11-19,Data scientist,True,,,bachelors,,203000,309000,hybrid,True
+greenhouse:duolingo:8759720002,Duolingo,Senior Marketing Analytics Manager,senior,2026-11-19,2026-11-19,Data analyst,True,,,bachelors,,154700,209300,not_stated,False
+greenhouse:earnin:8248342,Earnin,Staff Credit Risk Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,7,not_stated,,173928,245773,remote,True
+greenhouse:ebanx:7655627003,EBANX,Senior Product Analyst | Financial Products,senior,2026-11-19,2026-11-19,Product analyst,True,,,not_stated,,,,not_stated,False
+greenhouse:ebanx:7991962003,EBANX,Senior Product Analyst | Payout,senior,2026-11-19,2026-11-19,Product analyst,True,,,not_stated,,,,onsite,False
+greenhouse:ebanx:8011812003,EBANX,Data Science Specialist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,,bachelors,,,,not_stated,False
+greenhouse:ebanx:8020718003,EBANX,Chargeback and Fraud Prevention Product Analyst,unspecified,2026-11-19,2026-11-19,Product analyst,False,,,bachelors,,,,not_stated,False
+greenhouse:elastic:8177119,Elastic,"Business Analyst, Marketing-1 (Fixed Term)",entry,2026-11-19,2026-11-19,Business analyst,False,,3,not_stated,,,,not_stated,False
+greenhouse:elastic:8244449,Elastic,"Analytics Engineer, HR Analytics",unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,2,not_stated,,,,not_stated,True
+greenhouse:epicgames:6230436004,Epic Games,"Senior Data Scientist, Transparency & Regulatory",senior,2026-11-19,2026-11-19,Data scientist,True,,5,not_stated,,,,not_stated,False
+greenhouse:epicgames:6231468004,Epic Games,"Senior Data Scientist, Transparency & Regulatory",senior,2026-11-19,2026-11-19,Data scientist,True,,5,not_stated,,145181,266166,not_stated,False
+greenhouse:everlane:7977736003,Everlane,Director of Data Science & Analytics,senior,2026-11-19,2026-11-19,Data scientist,True,,3,bachelors,,170000,170000,hybrid,False
+greenhouse:faire:8804205002,Faire,Senior Product Analytics Engineer - Ads,senior,2026-11-19,2026-11-19,Analytics engineer,True,,4,bachelors,,196000,269500,hybrid,False
+greenhouse:faire:8828560002,Faire,Senior Finance Analytics Engineer,senior,2026-11-19,2026-11-19,Analytics engineer,True,,5,bachelors,,174500,240000,hybrid,True
+greenhouse:faire:8833031002,Faire,Senior Analytics Engineer - Retailer Growth,senior,2026-11-19,2026-11-19,Analytics engineer,True,,4,bachelors,,196000,269500,hybrid,False
+greenhouse:fanduel:8055746,FanDuel,"Campaign Analytics, Data Analyst",unspecified,2026-11-19,2026-11-19,Data analyst,False,,1,bachelors,,90000,112000,hybrid,False
+greenhouse:fanduel:8070473,FanDuel,Senior Product Analyst,senior,2026-11-19,2026-11-19,Product analyst,True,,4,bachelors,,106000,133000,not_stated,True
+greenhouse:fanduel:8084343,FanDuel,"Data Science Manager, MLB",senior,2026-11-19,2026-11-19,Data scientist,True,,5,bachelors,,149000,186000,hybrid,False
+greenhouse:fanduel:8093107,FanDuel,Analytics Engineer,unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,3,bachelors,,116000,152250,hybrid,False
+greenhouse:fanduel:8303304,FanDuel,"Data Scientist, Risk",unspecified,2026-11-19,2026-11-19,Data scientist,False,,1,bachelors,,116000,145000,hybrid,False
+greenhouse:fanduel:8303936,FanDuel,Staff Analytics Engineer,senior,2026-11-19,2026-11-19,Analytics engineer,True,,7,bachelors,,159000,199000,not_stated,False
+greenhouse:fanduel:8325673,FanDuel,Product Analyst,unspecified,2026-11-19,2026-11-19,Product analyst,False,,2,bachelors,,90000,112000,hybrid,False
+greenhouse:fanduel:8337243,FanDuel,Product Analyst,unspecified,2026-11-19,2026-11-19,Product analyst,False,,2,bachelors,,90000,112000,hybrid,False
+greenhouse:fanduel:8357302,FanDuel,Analytics Engineer,unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,1,bachelors,,98000,122000,hybrid,False
+greenhouse:fanduel:8368191,FanDuel,Analytics Engineer,unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,3,bachelors,,116000,145000,hybrid,False
+greenhouse:fetch:4433775009,Fetch,Business Intelligence Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,1,bachelors,,70000,75000,hybrid,True
+greenhouse:figma:6130865004,Figma,"Director, Data Science",senior,2026-11-19,2026-11-19,Data scientist,True,,7,not_stated,,290000,376000,not_stated,True
+greenhouse:figma:6249978004,Figma,Technical Operations & Insights Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,,not_stated,,140000,245000,not_stated,False
+greenhouse:fivetran:8017414003,Fivetran,Senior Product Analyst,senior,2026-11-19,2026-11-19,Product analyst,True,,,not_stated,,156082,195102,hybrid,True
+greenhouse:fivetran:8031705003,Fivetran,Senior Pricing & Monetization Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,,phd,,215424,269280,hybrid,False
+greenhouse:flexport:8040985,Flexport,Product Data Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,1,not_stated,,,,not_stated,False
+greenhouse:flexport:8269055,Flexport,Senior Applied Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,5,not_stated,,,,onsite,False
+greenhouse:forter:8909336002,Forter,Decision Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,4,phd,,,,hybrid,True
+greenhouse:gemini:7905301,Gemini,Senior Fraud Data Scientist (Credit Card),senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,116250,155000,hybrid,False
+greenhouse:gitlab:8827370002,GitLab,Staff Data Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,,not_stated,,,,remote,False
+greenhouse:gitlab:8922013002,GitLab,"Data Scientist, Enterprise Analytics",unspecified,2026-11-19,2026-11-19,Data scientist,False,,3,not_stated,,86400,176400,remote,True
+greenhouse:gitlab:8922062002,GitLab,"Senior Manager, Data Science",senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,152800,259200,remote,True
+greenhouse:gitlab:8931768002,GitLab,"Director, Data Science",senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,209600,314400,remote,False
+greenhouse:guild:8095504,Guild,"Lead Data Scientist, Forecasting",senior,2026-11-19,2026-11-19,Data scientist,True,,5,not_stated,,140000,200000,remote,True
+greenhouse:gusto:7283301,Gusto,"Senior Manager, Head of Sales Data Science & Analytics",senior,2026-11-19,2026-11-19,Data scientist,True,,10,not_stated,,185000,255000,hybrid,True
+greenhouse:gusto:7357545,Gusto,"Senior Data Science Manager, Growth",senior,2026-11-19,2026-11-19,Data scientist,True,,10,not_stated,,185000,255000,hybrid,True
+greenhouse:gusto:7656216,Gusto,"Data Scientist, Risk",unspecified,2026-11-19,2026-11-19,Data scientist,False,,7,not_stated,,186000,230000,hybrid,True
+greenhouse:gusto:8263050,Gusto,Lead CX Business Intelligence Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,5,not_stated,,132210,200000,hybrid,True
+greenhouse:hellofresh:7387627,HelloFresh,[HelloConnect] Product Data Analyst (SQL/Python),unspecified,2026-11-19,2026-11-19,Data analyst,False,,,not_stated,,,,remote,False
+greenhouse:hellofresh:8002501,HelloFresh,Senior Marketing Data Analyst Pricing (all genders),senior,2026-11-19,2026-11-19,Data analyst,True,,4,not_stated,,,,hybrid,True
+greenhouse:hellofresh:8179942,HelloFresh,"Senior BI Analyst, Reporting & BI (m/f/x)",senior,2026-11-19,2026-11-19,Data analyst,True,,6,not_stated,,82000,92000,hybrid,False
+greenhouse:hellofresh:8278752,HelloFresh,"Senior Product Analyst, Consumer Analytics",senior,2026-11-19,2026-11-19,Product analyst,True,,5,bachelors,,,,not_stated,True
+greenhouse:hellofresh:8280296,HelloFresh,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,,,hybrid,False
+greenhouse:hellofresh:8324491,HelloFresh,"Senior Data Scientist, Customer Value Forecasting",senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,170000,200000,hybrid,True
+greenhouse:justworks:7960800,Justworks,Senior Data Scientist - Product Analytics,senior,2026-11-19,2026-11-19,Data scientist,True,,7,not_stated,,166000,214000,hybrid,True
+greenhouse:justworks:8236883,Justworks,Senior Data Scientist - Applied ML,senior,2026-11-19,2026-11-19,Data scientist,True,,7,not_stated,,166000,214000,hybrid,True
+greenhouse:justworks:8375411,Justworks,Senior Data Scientist - Advanced Analytics,senior,2026-11-19,2026-11-19,Data scientist,True,,7,not_stated,,166000,214000,hybrid,True
+greenhouse:klaviyo:8048080003,Klaviyo,"Lead Product Data Scientist, Forecasting",senior,2026-11-19,2026-11-19,Data scientist,True,,10,not_stated,,172000,258000,not_stated,True
+greenhouse:klaviyo:8048082003,Klaviyo,"Lead Product Data Scientist, Agents",senior,2026-11-19,2026-11-19,Data scientist,True,,10,not_stated,,172000,258000,not_stated,True
+greenhouse:liftoff:8330805,Liftoff,Lead Data Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,8,bachelors,,142000,195000,remote,False
+greenhouse:lucidmotors:4924654007,Lucid Motors,Data Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,3,bachelors,,,,not_stated,False
+greenhouse:lucidmotors:4928050007,Lucid Motors,Data Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,3,bachelors,,,,not_stated,False
+greenhouse:lyft:8620998002,Lyft,"Senior Data Scientist, Algorithm, Lyft Biz",senior,2026-11-19,2026-11-19,Data scientist,True,,5,not_stated,,148000,185000,hybrid,False
+greenhouse:lyft:8621789002,Lyft,"Senior Data Scientist, Algorithms, Lyft Biz",senior,2026-11-19,2026-11-19,Data scientist,True,,5,not_stated,,148000,185000,hybrid,False
+greenhouse:lyft:8733597002,Lyft,"Data Scientist - Algorithms, Mapping",unspecified,2026-11-19,2026-11-19,Data scientist,False,,3,not_stated,,108000,135000,hybrid,False
+greenhouse:lyft:8772592002,Lyft,Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,2,not_stated,,129709,192000,hybrid,False
+greenhouse:lyft:8811738002,Lyft,"Data Science, Metrics",unspecified,2026-11-19,2026-11-19,Data scientist,False,,3,not_stated,,108000,135000,hybrid,False
+greenhouse:lyft:8856442002,Lyft,"Data Scientist, Decisions - Mapping",unspecified,2026-11-19,2026-11-19,Data scientist,False,,1,not_stated,,88000,110000,hybrid,False
+greenhouse:lyft:8856443002,Lyft,"Data Scientist, Algorithms - Dynamic Pricing",unspecified,2026-11-19,2026-11-19,Data scientist,False,,1,masters,,128000,160000,hybrid,False
+greenhouse:lyft:8908005002,Lyft,"Data Scientist, Algorithms - Pricing - Rider Engagement",unspecified,2026-11-19,2026-11-19,Data scientist,False,,1,masters,,128000,128000,hybrid,False
+greenhouse:lyft:8938458002,Lyft,"Senior Data Scientist, Autonomous Vehicles",senior,2026-11-19,2026-11-19,Data scientist,True,,,masters,,136000,170000,hybrid,False
+greenhouse:mercury:6179231004,Mercury,Senior Data Scientist - Risk ML,senior,2026-11-19,2026-11-19,Data scientist,True,,1,not_stated,,157400,250900,not_stated,True
+greenhouse:mercury:6186428004,Mercury,Senior Data Analyst - Reconciliation,senior,2026-11-19,2026-11-19,Data analyst,True,,6,not_stated,,173100,235100,not_stated,False
+greenhouse:mercury:6217794004,Mercury,Senior Analytics Engineer,senior,2026-11-19,2026-11-19,Analytics engineer,True,,4,not_stated,,157400,208300,not_stated,False
+greenhouse:mercury:6221254004,Mercury,Senior Data Scientist - Growth,senior,2026-11-19,2026-11-19,Data scientist,True,,6,not_stated,,189700,250900,not_stated,False
+greenhouse:mercury:6248646004,Mercury,Senior and Staff Data Scientist - Credit and Lending ML,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,157400,298800,not_stated,True
+greenhouse:mixpanel:8115028,Mixpanel,"Senior Data Scientist, AI Product Insights",senior,2026-11-19,2026-11-19,Data scientist,True,,5,phd,,235500,277000,not_stated,True
+greenhouse:moloco:7985823003,Moloco,"Data Scientist II, Product - Moloco Commerce Media",senior,2026-11-19,2026-11-19,Data scientist,True,,3,bachelors,,125800,180000,not_stated,False
+greenhouse:moloco:8009687003,Moloco,"Senior Data Scientist, Growth Analytics",senior,2026-11-19,2026-11-19,Data scientist,True,,4,bachelors,,153000,225000,not_stated,False
+greenhouse:moloco:8016125003,Moloco,Senior Marketing Insights Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,,not_stated,,136000,220800,not_stated,True
+greenhouse:moloco:8105417003,Moloco,"Manager, Business Analytics (Revenue Forecasting)",senior,2026-11-19,2026-11-19,Business analyst,True,,,not_stated,,136000,220800,not_stated,True
+greenhouse:mongodb:8135458,MongoDB,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,,masters,,,,hybrid,False
+greenhouse:mongodb:8224590,MongoDB,Senior Data Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,,not_stated,,,,hybrid,False
+greenhouse:mongodb:8328780,MongoDB,Senior Data Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,5,not_stated,,,,hybrid,False
+greenhouse:monzo:6369658,Monzo,Lead Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,,,remote,False
+greenhouse:monzo:8232732,Monzo,Staff Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,,,remote,False
+greenhouse:monzo:8385865,Monzo,Senior Regulatory Reporting Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,,not_stated,,,,hybrid,False
+greenhouse:netlify:8859322002,Netlify,Senior Staff Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,8,not_stated,,204000,275000,remote,True
+greenhouse:nextdoor:8198106,Nextdoor,Staff Data Scientist - Ads Marketplace,senior,2026-11-19,2026-11-19,Data scientist,True,,10,phd,,190000,283000,hybrid,True
+greenhouse:okta:7780488,Okta,Senior Data Analyst (Auth0),senior,2026-11-19,2026-11-19,Data analyst,True,,5,bachelors,,,,not_stated,True
+greenhouse:okta:7917957,Okta,"Staff Product Analyst, Finance Technologies (Order to Cash)",senior,2026-11-19,2026-11-19,Product analyst,True,,8,bachelors,,148000,203500,not_stated,True
+greenhouse:okta:8128431,Okta,Senior Product Analyst - Finance Technology,senior,2026-11-19,2026-11-19,Product analyst,True,,3,bachelors,,,,not_stated,True
+greenhouse:okta:8138453,Okta,"Sr. Manager, Marketing Analytics",senior,2026-11-19,2026-11-19,Data analyst,True,,,not_stated,,170000,233000,not_stated,False
+greenhouse:okta:8159611,Okta,"Staff Product Analyst (Workday Payroll, Absence & Time Tracking)",senior,2026-11-19,2026-11-19,Product analyst,True,,,not_stated,,132000,203500,not_stated,False
+greenhouse:okta:8204938,Okta,Marketing Analytics Manager,senior,2026-11-19,2026-11-19,Data analyst,True,,,not_stated,,132000,182000,not_stated,False
+greenhouse:okta:8213700,Okta,"Staff Product Analyst, Finance Technologies (Source to Pay)",senior,2026-11-19,2026-11-19,Product analyst,True,,8,bachelors,,132000,181500,not_stated,True
+greenhouse:okta:8300397,Okta,"Sustainability Data, Reporting & Automation Sr Data Analyst",senior,2026-11-19,2026-11-19,Data analyst,True,,4,masters,,,,hybrid,False
+greenhouse:okta:8304288,Okta,Senior Data Analyst (Auth0),senior,2026-11-19,2026-11-19,Data analyst,True,,,not_stated,,114000,156200,hybrid,True
+greenhouse:okta:8335959,Okta,Sr. Product Analyst (Xactly),senior,2026-11-19,2026-11-19,Product analyst,True,,3,bachelors,,,,not_stated,False
+greenhouse:onetrust:8213311,OneTrust,Principal Software Engineer – Data Analytics,senior,2026-11-19,2026-11-19,Data analyst,True,,10,bachelors,,139725,209588,hybrid,False
+greenhouse:onetrust:8383375,OneTrust,Information Security GRC Third-Party Risk Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,,not_stated,,,,hybrid,False
+greenhouse:oscar:7914965,Oscar,"Senior Data Scientist, Pharmacy",senior,2026-11-19,2026-11-19,Data scientist,True,,2,bachelors,,163944,215176,hybrid,False
+greenhouse:oscar:8083703,Oscar,"Senior Data Scientist, Risk Adjustment",senior,2026-11-19,2026-11-19,Data scientist,True,,3,not_stated,,163944,215176,hybrid,False
+greenhouse:oscar:8119603,Oscar,"Senior Data Scientist, AI Enablement",senior,2026-11-19,2026-11-19,Data scientist,True,,2,not_stated,,163944,215176,hybrid,True
+greenhouse:oscar:8129172,Oscar,"Senior Data Scientist, Lucie",senior,2026-11-19,2026-11-19,Data scientist,True,,3,not_stated,,163944,215176,hybrid,False
+greenhouse:oscar:8193718,Oscar,"Senior Analyst, Data Analytics, SIU",senior,2026-11-19,2026-11-19,Data analyst,True,,1,not_stated,,75265,109761,remote,False
+greenhouse:oscar:8233063,Oscar,"Senior Director, Data Science, Core Insurance & Network",senior,2026-11-19,2026-11-19,Data scientist,True,,5,not_stated,,240120,315158,hybrid,False
+greenhouse:oscar:8256400,Oscar,"Senior Data Scientist, Fraud",senior,2026-11-19,2026-11-19,Data scientist,True,,3,not_stated,,163944,215176,hybrid,False
+greenhouse:oscar:8386374,Oscar,"Director, Data Science",senior,2026-11-19,2026-11-19,Data scientist,True,,3,not_stated,,218592,286902,hybrid,True
+greenhouse:oura:4304779009,Oura,"Senior Data Analyst, Supply Chain",senior,2026-11-19,2026-11-19,Data analyst,True,,,masters,,147900,203000,remote,True
+greenhouse:oura:4373152009,Oura,Senior Data Scientist - Marketing,senior,2026-11-19,2026-11-19,Data scientist,True,,6,masters,,147900,203000,remote,True
+greenhouse:oura:4444704009,Oura,Senior Manufacturing Data Science & Machine Learning Engineer,senior,2026-11-19,2026-11-19,Data scientist,True,,5,bachelors,,172550,203000,hybrid,False
+greenhouse:oura:4454668009,Oura,Senior ML Data Scientist - Women’s Health,senior,2026-11-19,2026-11-19,Data scientist,True,,3,phd,,147900,203000,remote,False
+greenhouse:oura:4472288009,Oura,"Senior Data Scientist, Hardware Quality",senior,2026-11-19,2026-11-19,Data scientist,True,,6,masters,,147900,203000,remote,False
+greenhouse:oura:4506567009,Oura,"Senior Data Analyst, Hardware",senior,2026-11-19,2026-11-19,Data analyst,True,,,masters,,148000,205000,hybrid,True
+greenhouse:payoneer:7988148,Payoneer,Product Analyst,unspecified,2026-11-19,2026-11-19,Product analyst,False,,3,bachelors,,,,not_stated,True
+greenhouse:payoneer:8211149,Payoneer,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,5,not_stated,,,,hybrid,True
+greenhouse:pendo:8936989002,Pendo,Sr. Analytics Engineer II,senior,2026-11-19,2026-11-19,Analytics engineer,True,,5,not_stated,,,,hybrid,False
+greenhouse:pinterest:5740948,Pinterest,"Sr. Data Scientist, Monetization",senior,2026-11-19,2026-11-19,Data scientist,True,,5,bachelors,,164428,287749,hybrid,False
+greenhouse:pinterest:6087213,Pinterest,"Sr. Data Scientist, Core",senior,2026-11-19,2026-11-19,Data scientist,True,,5,bachelors,,139764,287749,hybrid,False
+greenhouse:pinterest:6659114,Pinterest,Sr. Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,5,bachelors,,,,hybrid,False
+greenhouse:pinterest:7987856,Pinterest,"Staff Data Scientist, Trust and Safety",senior,2026-11-19,2026-11-19,Data scientist,True,,10,bachelors,,164695,339078,remote,False
+greenhouse:pinterest:8001932,Pinterest,"Staff Data Scientist, Forecasting",senior,2026-11-19,2026-11-19,Data scientist,True,,8,phd,,164695,339078,remote,False
+greenhouse:pinterest:8015346,Pinterest,"Staff Software, Engineering – Analytics Engineering, Core Data Science",senior,2026-11-19,2026-11-19,Analytics engineer,True,,6,bachelors,,177185,364795,remote,True
+greenhouse:pinterest:8015360,Pinterest,"Manager II, Engineering- Analytics Engineering, Core Data Science",senior,2026-11-19,2026-11-19,Analytics engineer,True,,6,bachelors,,177185,364795,remote,True
+greenhouse:pinterest:8140389,Pinterest,Master's University Grad Data Scientist (USA),unspecified,2026-11-19,2026-11-19,Data scientist,False,,,not_stated,,124950,168000,hybrid,False
+greenhouse:pinterest:8213988,Pinterest,"Software Engineer II, Data Analytics & Engineering",senior,2026-11-19,2026-11-19,Data analyst,True,,2,bachelors,,123696,254667,remote,False
+greenhouse:pinterest:8280111,Pinterest,"Sr. Data Scientist, Performance Marketing",senior,2026-11-19,2026-11-19,Data scientist,True,,5,masters,,139764,287749,remote,False
+greenhouse:point72:7001158002,Point72,Cubist Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,,masters,,,,not_stated,False
+greenhouse:point72:7045938002,Point72,Cubist Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,,masters,,,,not_stated,False
+greenhouse:point72:7045979002,Point72,Cubist Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,5,masters,,,,not_stated,False
+greenhouse:point72:7045995002,Point72,Cubist Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,5,masters,,,,not_stated,False
+greenhouse:point72:7695570002,Point72,"Data Scientist, Proprietary Research",unspecified,2026-11-19,2026-11-19,Data scientist,False,,1,masters,,125000,150000,not_stated,False
+greenhouse:point72:8557639002,Point72,Access and Identity Management - Junior Business Analyst,entry,2026-11-19,2026-11-19,Business analyst,False,,4,not_stated,,,,not_stated,True
+greenhouse:point72:8630027002,Point72,"AI Product Analyst, Market Intelligence, Singapore",unspecified,2026-11-19,2026-11-19,Product analyst,False,,2,not_stated,,,,not_stated,False
+greenhouse:point72:8780031002,Point72,Fund Reporting Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,2,not_stated,,,,not_stated,False
+greenhouse:point72:8877421002,Point72,Technical Business Analyst,unspecified,2026-11-19,2026-11-19,Business analyst,False,,30,not_stated,,,,not_stated,False
+greenhouse:prizepicks:7826517003,PrizePicks,Business Intelligence Analyst - Game Ops,unspecified,2026-11-19,2026-11-19,Data analyst,False,,,bachelors,,80000,110000,remote,False
+greenhouse:prizepicks:8036120003,PrizePicks,"Manager, Lifecycle Marketing Analytics",senior,2026-11-19,2026-11-19,Data analyst,True,,1,not_stated,,190000,210000,remote,True
+greenhouse:prizepicks:8036123003,PrizePicks,"Manager, Data Analytics and Engineering",senior,2026-11-19,2026-11-19,Data analyst,True,,8,not_stated,,215000,235000,remote,False
+greenhouse:qualtrics:8247259,Qualtrics,"Data Analyst, GTM Analytics",unspecified,2026-11-19,2026-11-19,Data analyst,False,,,not_stated,,,,hybrid,False
+greenhouse:qualtrics:8274176,Qualtrics,GTM Insights Analyst - GTM Analytics,unspecified,2026-11-19,2026-11-19,Data analyst,False,,2,not_stated,,,,hybrid,False
+greenhouse:reddit:7330347,Reddit,"Principal Data Scientist, Ads",senior,2026-11-19,2026-11-19,Data scientist,True,,8,masters,,268000,365100,not_stated,False
+greenhouse:reddit:7445240,Reddit,"Staff Data Scientist, Marketing",senior,2026-11-19,2026-11-19,Data scientist,True,,6,masters,,217000,303900,remote,False
+greenhouse:reddit:7721787,Reddit,"Staff Data Scientist, Ads",senior,2026-11-19,2026-11-19,Data scientist,True,,6,masters,,217000,303900,remote,False
+greenhouse:reddit:7721851,Reddit,"Staff Data Scientist, Ads",senior,2026-11-19,2026-11-19,Data scientist,True,,6,masters,,,,remote,False
+greenhouse:reddit:7931000,Reddit,"Staff Data Scientist, Marketing",senior,2026-11-19,2026-11-19,Data scientist,True,,6,masters,,,,remote,False
+greenhouse:reddit:7974605,Reddit,"Senior Staff Data Scientist, Consumer Relevance",senior,2026-11-19,2026-11-19,Data scientist,True,,8,phd,,232500,325500,remote,False
+greenhouse:reddit:8072076,Reddit,"Staff Data Scientist - Ads Measurement, Signals, Privacy",senior,2026-11-19,2026-11-19,Data scientist,True,,6,masters,,217000,303900,remote,False
+greenhouse:reddit:8103609,Reddit,"Staff Data Scientist - Ads Measurement, Signals, Privacy",senior,2026-11-19,2026-11-19,Data scientist,True,,6,masters,,,,remote,False
+greenhouse:reddit:8104403,Reddit,"Senior Data Scientist, Ads",senior,2026-11-19,2026-11-19,Data scientist,True,,4,masters,,190800,267100,remote,False
+greenhouse:reddit:8110339,Reddit,"Senior Data Scientist, Safety Enforcement",senior,2026-11-19,2026-11-19,Data scientist,True,,8,not_stated,,190800,267100,remote,True
+greenhouse:reddit:8126946,Reddit,Senior Data Scientist - Consumer,senior,2026-11-19,2026-11-19,Data scientist,True,,4,masters,,190800,267100,remote,False
+greenhouse:reddit:8282760,Reddit,Analytics Engineer,unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,3,bachelors,,164200,229990,remote,False
+greenhouse:reddit:8289345,Reddit,"Principal Data Scientist, User Ecosystem",senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,313000,365100,not_stated,False
+greenhouse:riotgames:7940524,Riot Games,Sr. Principal Insights Analyst - Central Product Insights,senior,2026-11-19,2026-11-19,Data analyst,True,,2,bachelors,,,,not_stated,False
+greenhouse:riotgames:8279959,Riot Games,Principal Insights Analyst - League of Legends,senior,2026-11-19,2026-11-19,Data analyst,True,,9,bachelors,,,,not_stated,False
+greenhouse:ripple:8257667,Ripple,"Senior Manager, Marketing Analytics",senior,2026-11-19,2026-11-19,Data analyst,True,,5,not_stated,,170000,210000,onsite,False
+greenhouse:ripple:8257675,Ripple,"Senior Manager, Marketing Analytics",senior,2026-11-19,2026-11-19,Data analyst,True,,5,not_stated,,,,onsite,False
+greenhouse:ripple:8257679,Ripple,"Senior Manager, Marketing Analytics",senior,2026-11-19,2026-11-19,Data analyst,True,,5,not_stated,,170000,200000,onsite,False
+greenhouse:ripple:8257700,Ripple,"Senior Manager, Marketing Analytics",senior,2026-11-19,2026-11-19,Data analyst,True,,5,not_stated,,170000,200000,onsite,False
+greenhouse:ripple:8260181,Ripple,Staff Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,,phd,,212000,265000,onsite,True
+greenhouse:riskified:8499857002,Riskified,Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,3,not_stated,,,,hybrid,False
+greenhouse:riskified:8653104002,Riskified,Junior Data Scientist,entry,2026-11-19,2026-11-19,Data scientist,False,,2,not_stated,,,,hybrid,True
+greenhouse:riskified:8786543002,Riskified,Staff Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,6,phd,,,,hybrid,False
+greenhouse:riskified:8944628002,Riskified,Staff Data Scientist- Foundation Models,senior,2026-11-19,2026-11-19,Data scientist,True,,6,phd,,,,hybrid,True
+greenhouse:robinhood:7997218,Robinhood,"Staff Data Scientist,  ML (Credit Risk)",senior,2026-11-19,2026-11-19,Data scientist,True,,7,not_stated,,170000,255000,not_stated,True
+greenhouse:robinhood:8072766,Robinhood,Staff Data Scientist (People Analytics & Insights),senior,2026-11-19,2026-11-19,Data scientist,True,,7,not_stated,,170000,255000,not_stated,False
+greenhouse:robinhood:8080893,Robinhood,"Senior Data Scientist, Product",senior,2026-11-19,2026-11-19,Data scientist,True,,5,not_stated,,139000,210000,not_stated,False
+greenhouse:robinhood:8180757,Robinhood,"Senior Manager,  Finance & Strategy Data Science",senior,2026-11-19,2026-11-19,Data scientist,True,,7,not_stated,,193000,290000,not_stated,True
+greenhouse:robinhood:8356065,Robinhood,"Senior Data Scientist, Experimentation",senior,2026-11-19,2026-11-19,Data scientist,True,,3,masters,,146000,220000,not_stated,True
+greenhouse:roblox:7856888,Roblox,Senior Data Analyst- Scaled Moderation,senior,2026-11-19,2026-11-19,Data analyst,True,,7,bachelors,,,,onsite,False
+greenhouse:roblox:8037082,Roblox,Senior Data Scientist - Discovery,senior,2026-11-19,2026-11-19,Data scientist,True,,4,masters,,193170,263670,onsite,False
+greenhouse:roblox:8127054,Roblox,"Senior Data Scientist, Consumer Apps",senior,2026-11-19,2026-11-19,Data scientist,True,,8,not_stated,,263670,322820,onsite,False
+greenhouse:roblox:8193712,Roblox,"Senior Data Scientist, Engine Infra",senior,2026-11-19,2026-11-19,Data scientist,True,,,bachelors,,221380,263670,onsite,False
+greenhouse:roblox:8240745,Roblox,"Senior Data Scientist, Monetary Policy",senior,2026-11-19,2026-11-19,Data scientist,True,,5,phd,,263670,322820,onsite,False
+greenhouse:roblox:8247229,Roblox,Principal Data Scientist - Safety,senior,2026-11-19,2026-11-19,Data scientist,True,,7,phd,,274000,373680,onsite,False
+greenhouse:roblox:8301234,Roblox,"Principal Data Scientist, Creator",senior,2026-11-19,2026-11-19,Data scientist,True,,,bachelors,,322820,373680,onsite,True
+greenhouse:roblox:8303926,Roblox,"Senior Data Scientist, Marketplace Economics",senior,2026-11-19,2026-11-19,Data scientist,True,,6,not_stated,,263670,322820,onsite,False
+greenhouse:roblox:8332448,Roblox,"Senior Data Analyst, Moderation Operations",senior,2026-11-19,2026-11-19,Data analyst,True,,5,bachelors,,167910,205690,onsite,False
+greenhouse:roblox:8351343,Roblox,"Principal Data Scientist, Economy Recommendations",senior,2026-11-19,2026-11-19,Data scientist,True,,8,not_stated,,322820,373680,onsite,False
+greenhouse:roblox:8384186,Roblox,[2027] Data Scientist - PhD Early Career - Safety,entry,2026-11-19,2026-11-19,Data scientist,False,,,phd,,185860,221380,onsite,False
+greenhouse:rubrik:8242403,Rubrik,Senior Business Analyst,senior,2026-11-19,2026-11-19,Business analyst,True,,6,bachelors,,,,not_stated,False
+greenhouse:salesloft:8111801,Salesloft,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,1,not_stated,,,,hybrid,False
+greenhouse:samsara:7917475,Samsara,Senior AI Data & Analytics Engineer II,senior,2026-11-19,2026-11-19,Analytics engineer,True,,8,not_stated,,137445,231000,hybrid,True
+greenhouse:samsara:8281479,Samsara,Senior AI Data & Analytics Engineer II,senior,2026-11-19,2026-11-19,Analytics engineer,True,,8,not_stated,,137445,231000,hybrid,True
+greenhouse:samsara:8281482,Samsara,Senior AI Data & Analytics Engineer II,senior,2026-11-19,2026-11-19,Analytics engineer,True,,8,not_stated,,137445,231000,hybrid,True
+greenhouse:samsara:8281483,Samsara,Senior AI Data & Analytics Engineer II,senior,2026-11-19,2026-11-19,Analytics engineer,True,,8,not_stated,,137445,231000,hybrid,True
+greenhouse:samsara:8281489,Samsara,Senior AI Data & Analytics Engineer II,senior,2026-11-19,2026-11-19,Analytics engineer,True,,8,not_stated,,137445,231000,hybrid,True
+greenhouse:samsara:8281490,Samsara,Senior AI Data & Analytics Engineer II,senior,2026-11-19,2026-11-19,Analytics engineer,True,,8,not_stated,,137445,231000,hybrid,True
+greenhouse:samsara:8281491,Samsara,Senior AI Data & Analytics Engineer II,senior,2026-11-19,2026-11-19,Analytics engineer,True,,8,not_stated,,137445,231000,hybrid,True
+greenhouse:samsara:8302004,Samsara,Senior AI Data & Analytics Engineer II,senior,2026-11-19,2026-11-19,Analytics engineer,True,,8,not_stated,,137445,231000,hybrid,True
+greenhouse:samsara:8329357,Samsara,Head of Data Science,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,200200,357500,hybrid,False
+greenhouse:scaleai:4729899005,Scale AI,"Senior Data Analyst, Public Sector",senior,2026-11-19,2026-11-19,Data analyst,True,,6,not_stated,,184000,230000,not_stated,False
+greenhouse:scopely:4596685008,Scopely,Senior Analytics Engineer,senior,2026-11-19,2026-11-19,Analytics engineer,True,,5,not_stated,,,,hybrid,False
+greenhouse:scopely:4626426008,Scopely,Analytics Engineer,unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,3,not_stated,,,,hybrid,False
+greenhouse:scopely:5181280008,Scopely,"Analytics Engineer, Finance",unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,,not_stated,,,,hybrid,False
+greenhouse:scopely:5212408008,Scopely,Data Analyst (CRM),unspecified,2026-11-19,2026-11-19,Data analyst,False,,,not_stated,,,,not_stated,False
+greenhouse:scopely:5222025008,Scopely,Analytics Engineer,unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,3,not_stated,,,,hybrid,True
+greenhouse:scopely:5234167008,Scopely,"Senior Data Scientist, Marketing",senior,2026-11-19,2026-11-19,Data scientist,True,,4,not_stated,,17100,253000,not_stated,False
+greenhouse:scopely:5283492008,Scopely,Product Analyst -  Star Trek Fleet Command,unspecified,2026-11-19,2026-11-19,Product analyst,False,,,not_stated,,,,hybrid,False
+greenhouse:scopely:5444467008,Scopely,Marketing Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,3,bachelors,,,,hybrid,False
+greenhouse:scopely:5471036008,Scopely,Lead Data Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,7,not_stated,,,,hybrid,False
+greenhouse:scopely:5479311008,Scopely,Senior Data Analyst - Scrabble GO!,senior,2026-11-19,2026-11-19,Data analyst,True,,,bachelors,,,,hybrid,False
+greenhouse:seatgeek:8287458,SeatGeek,"Senior Data Analyst, Supply",senior,2026-11-19,2026-11-19,Data analyst,True,,4,not_stated,,25000,157000,remote,True
+greenhouse:seatgeek:8287488,SeatGeek,"Senior Data Analyst, Supply",senior,2026-11-19,2026-11-19,Data analyst,True,,4,not_stated,,25000,157000,hybrid,True
+greenhouse:simplisafe:8125194,SimpliSafe,Manager - Digital Marketing Analytics,senior,2026-11-19,2026-11-19,Data analyst,True,,5,bachelors,,127700,170200,hybrid,True
+greenhouse:smartsheet:8007345,Smartsheet,Sr Principal Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,12,bachelors,,,,remote,True
+greenhouse:smartsheet:8056301,Smartsheet,Sr. Data Scientist II (Remote Eligible),senior,2026-11-19,2026-11-19,Data scientist,True,,8,bachelors,,155000,185000,remote,True
+greenhouse:sofi:8044835003,SoFi,Staff Data Analyst (Contract),senior,2026-11-19,2026-11-19,Data analyst,True,,4,bachelors,,,,remote,True
+greenhouse:spothero:8069541,SpotHero,Marketing Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,2,not_stated,,68000,86000,onsite,False
+greenhouse:squarespace:8249791,Squarespace,"Senior Manager, Data Science and Machine Learning",senior,2026-11-19,2026-11-19,Data scientist,True,,12,not_stated,,223000,358800,hybrid,True
+greenhouse:stripe:5416444,Stripe,Data Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,3,bachelors,,,,not_stated,True
+greenhouse:stripe:5601879,Stripe,Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,8,bachelors,,,,not_stated,True
+greenhouse:stripe:5601881,Stripe,Data Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,6,bachelors,,,,not_stated,True
+greenhouse:stripe:5895430,Stripe,Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,8,bachelors,,,,not_stated,True
+greenhouse:stripe:7923653,Stripe,"Data Science Manager, Risk",senior,2026-11-19,2026-11-19,Data scientist,True,,10,phd,,,,not_stated,False
+greenhouse:stripe:8189018,Stripe,Third Party Risk Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,3,not_stated,,,,not_stated,False
+greenhouse:stripe:8189909,Stripe,"Data Analyst, SF",unspecified,2026-11-19,2026-11-19,Data analyst,False,,2,bachelors,,,,not_stated,True
+greenhouse:stripe:8222149,Stripe,Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,3,bachelors,,193232,193232,not_stated,False
+greenhouse:stripe:8230296,Stripe,Data Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,3,bachelors,,,,not_stated,True
+greenhouse:stripe:8287916,Stripe,Credit Risk Analyst Commercial Underwriter,unspecified,2026-11-19,2026-11-19,Data analyst,False,,5,bachelors,,,,not_stated,False
+greenhouse:stripe:8335413,Stripe,"Manager, Marketing Analytics",senior,2026-11-19,2026-11-19,Data analyst,True,,3,bachelors,,,,not_stated,False
+greenhouse:stripe:8354566,Stripe,AMER Data Analyst - Sales Strategy and Operations,unspecified,2026-11-19,2026-11-19,Data analyst,False,,3,not_stated,,,,not_stated,True
+greenhouse:stripe:8364868,Stripe,Finance and Strategy Data Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,,not_stated,,,,not_stated,False
+greenhouse:taskrabbit:8212036,TaskRabbit,Staff Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,7,bachelors,,170000,225000,hybrid,False
+greenhouse:tebra:4749058005,Tebra,Senior Analytics Engineer,senior,2026-11-19,2026-11-19,Analytics engineer,True,,5,bachelors,,127000,145000,remote,False
+greenhouse:tide:8000351003,Tide,Senior Product Analyst,senior,2026-11-19,2026-11-19,Product analyst,True,,6,not_stated,,,,remote,False
+greenhouse:tide:8032588003,Tide,Lead Product Analyst,senior,2026-11-19,2026-11-19,Product analyst,True,,5,not_stated,,,,hybrid,False
+greenhouse:tripactions:7253232,Navan,"Senior Revenue Operations Analyst, Data Quality",senior,2026-11-19,2026-11-19,Data analyst,True,,2,bachelors,,86250,145000,not_stated,False
+greenhouse:tripactions:7255604,Navan,"Senior Revenue Operations Analyst, Data Quality",senior,2026-11-19,2026-11-19,Data analyst,True,,2,bachelors,,,,not_stated,False
+greenhouse:tripactions:8241262,Navan,Fraud Strategy Decision Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,7,bachelors,,,,not_stated,False
+greenhouse:twilio:8044650,Twilio,Senior Analytics Engineer,senior,2026-11-19,2026-11-19,Analytics engineer,True,,4,not_stated,,144800,212900,remote,False
+greenhouse:underdog:4727925005,Underdog,"Senior Analytics Engineer, Regulatory Reporting",senior,2026-11-19,2026-11-19,Analytics engineer,True,,,not_stated,,160000,195000,remote,True
+greenhouse:upgrade:4748583005,Upgrade,Merchant Risk Data Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,3,not_stated,,,,hybrid,False
+greenhouse:upstart:8120123,Upstart,Staff Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,6,not_stated,,15000,230900,remote,False
+greenhouse:upstart:8171550,Upstart,Principal Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,8,not_stated,,15000,270400,remote,False
+greenhouse:upstart:8267029,Upstart,"Principal Data Scientist, Marketing Measurement",senior,2026-11-19,2026-11-19,Data scientist,True,,8,masters,,15000,270400,remote,True
+greenhouse:upstart:8314331,Upstart,"Senior Manager, Data Science",senior,2026-11-19,2026-11-19,Data scientist,True,,10,not_stated,,15000,270400,remote,True
+greenhouse:upstart:8401278,Upstart,"Fraud Analyst, Secured Lending",unspecified,2026-11-19,2026-11-19,Data analyst,False,,3,bachelors,,15000,160100,remote,False
+greenhouse:warp:5828901004,Warp,Analytics Engineer,unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,6,not_stated,,180000,210000,remote,True
+greenhouse:waymo:7239320,Waymo,"Senior Staff Manager, Data Science",senior,2026-11-19,2026-11-19,Data scientist,True,,8,phd,,298000,368000,hybrid,False
+greenhouse:waymo:7455592,Waymo,Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,3,phd,,170000,216000,hybrid,False
+greenhouse:waymo:7456042,Waymo,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,3,phd,,204000,259000,hybrid,False
+greenhouse:waymo:7458013,Waymo,Staff Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,5,phd,,238000,302000,hybrid,False
+greenhouse:waymo:7959074,Waymo,Senior Business Intelligence Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,5,not_stated,,168000,207000,hybrid,False
+greenhouse:waymo:8034894,Waymo,"Staff Product Data Scientist, Fleet Infrastructure",senior,2026-11-19,2026-11-19,Data scientist,True,,8,not_stated,,230000,284000,remote,False
+greenhouse:waymo:8163689,Waymo,"Senior Data Scientist, Simulation Capacity Optimization",senior,2026-11-19,2026-11-19,Data scientist,True,,3,bachelors,,213000,263000,remote,False
+greenhouse:wizeline:7838717,Wizeline,Data Scientist - ML Engineering,unspecified,2026-11-19,2026-11-19,Data scientist,False,,,not_stated,,,,hybrid,True
+greenhouse:wizeline:8265817,Wizeline,Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,4,not_stated,,,,not_stated,True
+greenhouse:wizeline:8265820,Wizeline,Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,4,not_stated,,,,not_stated,True
+greenhouse:workato:8870119002,Workato,Analytics Engineer,unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,2,not_stated,,,,remote,True
+greenhouse:wrike:4353721005,Wrike,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,4,not_stated,,,,hybrid,True
+greenhouse:wrike:4713775005,Wrike,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,4,not_stated,,,,hybrid,True
+greenhouse:wrike:4713776005,Wrike,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,4,not_stated,,,,hybrid,True
+greenhouse:wrike:4713777005,Wrike,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,4,not_stated,,,,hybrid,True
+greenhouse:yext:8346018,Yext,Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,3,bachelors,,,,hybrid,True
+greenhouse:zocdoc:7560841,Zocdoc,"Staff Data Scientist, Marketplace Analytics",senior,2026-11-19,2026-11-19,Data scientist,True,,8,bachelors,,200000,270000,remote,True
+greenhouse:zocdoc:7958522,Zocdoc,"Senior Data Scientist, Marketing",senior,2026-11-19,2026-11-19,Data scientist,True,,5,not_stated,,160000,220000,hybrid,False
+greenhouse:zocdoc:7967886,Zocdoc,"Director, Marketing Data Science",senior,2026-11-19,2026-11-19,Data scientist,True,,,bachelors,,220000,300000,hybrid,True
+greenhouse:zocdoc:8170587,Zocdoc,Healthcare Business Analyst,unspecified,2026-11-19,2026-11-19,Business analyst,False,,5,bachelors,,,,not_stated,False
+greenhouse:zocdoc:8335345,Zocdoc,Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,2,bachelors,,165000,175000,remote,False
+greenhouse:zocdoc:8356769,Zocdoc,Staff Analytics Engineer,senior,2026-11-19,2026-11-19,Analytics engineer,True,,3,not_stated,,180000,250000,hybrid,False
+lever:alltrails:8c957e15-b4a8-4b7f-af20-a5982835546b,AllTrails,Data Science & Engineering Manager,senior,2026-11-19,2026-11-19,Data scientist,True,,5,not_stated,,,,remote,False
+lever:arcadia:16fb294b-eb50-4f1d-a3e9-fd0c34a8594e,Arcadia,Lead Analytics Engineer - Data Modeling & Quality,senior,2026-11-19,2026-11-19,Analytics engineer,True,,,bachelors,,,,hybrid,True
+lever:coupa:0c8d89da-97a3-4755-acae-cd176deda96d,Coupa,Sr Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,,,not_stated,True
+lever:coupa:1bc9ae5a-ed7f-41e1-a299-49a1e33ee1e0,Coupa,Principal Data Scientist - 11771,senior,2026-11-19,2026-11-19,Data scientist,True,,8,not_stated,,,,hybrid,True
+lever:coupa:28856abf-2643-4470-84ba-87325efb7563,Coupa,Lead Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,,,not_stated,True
+lever:gopuff:781c7f24-f97a-4828-a52b-e3c249059302,Gopuff,Lead Data Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,5,bachelors,,,,not_stated,False
+lever:gopuff:8783c988-e446-43a7-8a7d-b34a58397d22,Gopuff,Senior Data Scientist - Delivery Tech,senior,2026-11-19,2026-11-19,Data scientist,True,,2,phd,,160000,200000,remote,False
+lever:gopuff:ad903dc0-59f2-44fe-a5e6-b59488e3cef9,Gopuff,"Senior Oracle Business Analyst, Finance",senior,2026-11-19,2026-11-19,Business analyst,True,,5,bachelors,,112000,140000,not_stated,False
+lever:gopuff:bfa7bc15-793e-486c-a3f5-b27d84c53025,Gopuff,Analytics Engineer,unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,3,bachelors,,100000,125000,not_stated,True
+lever:gopuff:ea150a17-dd51-4805-bd85-c2f40411fc57,Gopuff,Principal Data Scientist - Consumer,senior,2026-11-19,2026-11-19,Data scientist,True,,10,phd,,180000,240000,remote,True
+lever:lyrahealth:406dfb24-d40d-4bba-88e1-7a2832b47b33,Lyra Health,"Sr. Business Analyst, Salesforce",senior,2026-11-19,2026-11-19,Business analyst,True,,5,bachelors,,,,not_stated,False
+lever:lyrahealth:d976452a-4242-41a7-b401-490ccc64a05e,Lyra Health,Analytics Engineer,unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,3,not_stated,,,,not_stated,False
+lever:lyrahealth:eafbaf7e-3bd5-445d-b3e2-d5927db6bd9f,Lyra Health,Sr. Data Scientist - AI Research,senior,2026-11-19,2026-11-19,Data scientist,True,,,masters,,,,not_stated,False
+lever:metabase:5eca795c-48dd-496a-be23-2181068a5450,Metabase,Analytics Engineer,unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,,bachelors,,95400,190000,remote,True
+lever:nium:27bc36a0-da5e-42c0-b3f1-78b360b9e5eb,Nium,Lead Analyst - Portfolio Intelligence & Fraud Analytics,senior,2026-11-19,2026-11-19,Data analyst,True,,4,not_stated,,,,not_stated,False
+lever:nium:301b8e84-d2bb-46a0-bc2b-116459a1c357,Nium,Sr Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,,,hybrid,False
+lever:ro:3910baa9-f961-4380-ad0a-01deec07f7a2,Ro,"Analytics Engineer, Conversational Analytics",unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,4,not_stated,,137300,166000,not_stated,True
+lever:rover:30ccddec-5437-4eb3-9294-5ecd86996281,Rover,"Business Analyst, Finance Analytics",unspecified,2026-11-19,2026-11-19,Business analyst,False,,3,not_stated,,83931,108167,hybrid,True
+lever:rover:39b3862d-7873-404c-8dc1-f95664ca5882,Rover,"Lead Data Analyst, Marketing (SEM)",senior,2026-11-19,2026-11-19,Data analyst,True,,6,not_stated,,,,not_stated,True
+lever:rover:960fcc2f-daf5-4865-95fd-5d362302e6cc,Rover,Senior Product Analyst,senior,2026-11-19,2026-11-19,Product analyst,True,,5,not_stated,,129139,129139,hybrid,True
+lever:spotify:1bbaf909-5ff3-4ed6-87ca-f7ff007a169c,Spotify,Data Scientist - Music Mission,unspecified,2026-11-19,2026-11-19,Data scientist,False,,4,not_stated,,,,not_stated,False
+lever:spotify:56ea6f2e-f20b-4e46-ab94-d3eb0a89482d,Spotify,Data Scientist - Music Promotion,unspecified,2026-11-19,2026-11-19,Data scientist,False,,,not_stated,,,,not_stated,False
+lever:spotify:b4f6cd01-1d5d-41a9-b287-6d10416da03c,Spotify,Data Scientist  - Business Analytics,unspecified,2026-11-19,2026-11-19,Data scientist,False,,5,bachelors,,,,not_stated,False
+lever:spotify:babebec3-0061-4c39-a4ad-c51a54d23567,Spotify,"Senior Data Scientist, Artist-First AI Music lab",senior,2026-11-19,2026-11-19,Data scientist,True,,,not_stated,,144714,206735,not_stated,True
+lever:theathletic:8ce32ac7-13d2-4b27-9bee-4ba3d6a97884,The Athletic,Data Scientist (Remote),unspecified,2026-11-19,2026-11-19,Data scientist,False,,2,not_stated,,125000,145000,remote,True
+lever:veeva:0382fb4f-23fe-4ae6-90bc-7f6f3257e585,Veeva,Data Scientist - Analytics Business Consulting,unspecified,2026-11-19,2026-11-19,Data scientist,False,,2,phd,,,,not_stated,False
+lever:veeva:1276cd2d-eef0-4920-8ad8-2aa41267b327,Veeva,Account Partner - Marketing Analytics,unspecified,2026-11-19,2026-11-19,Data analyst,False,,3,bachelors,,80000,300000,remote,False
+lever:veeva:1839fe56-7ba3-49f5-819d-545c1021fcd4,Veeva,Global Data Science Lead,senior,2026-11-19,2026-11-19,Data scientist,True,,5,phd,,120000,250000,remote,True
+lever:veeva:28960b3c-16b2-4dd2-bc1f-e18480401963,Veeva,Global Data Science Lead,senior,2026-11-19,2026-11-19,Data scientist,True,,5,phd,,120000,250000,not_stated,True
+lever:veeva:28c47d34-3ad6-4485-85a9-686b4239b9ea,Veeva,Marketing Analytics - Data Analyst - July 2027 Start Date - ADP,unspecified,2026-11-19,2026-11-19,Data analyst,False,,0,bachelors,,82500,82500,onsite,False
+lever:veeva:29fabe4e-f12a-4120-aed4-ba90f057372e,Veeva,Head of Data Analytics - Veeva Ostro,senior,2026-11-19,2026-11-19,Data analyst,True,,10,masters,,200000,300000,not_stated,False
+lever:veeva:2d2cce21-bba9-42e7-b1b8-e5cf83ebe4c2,Veeva,Marketing Analytics - Client Services Associate - July 2027 Start Date - ADP,entry,2026-11-19,2026-11-19,Data analyst,False,,0,bachelors,,82500,82500,onsite,False
+lever:veeva:398a6579-7bb0-4e63-b43a-2042d4947d56,Veeva,Senior Data Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,5,not_stated,,,,not_stated,False
+lever:veeva:39b95683-9c50-4721-aafe-68f3dad04f83,Veeva,Data Analyst,unspecified,2026-11-19,2026-11-19,Data analyst,False,,2,bachelors,,,,not_stated,True
+lever:veeva:4dc699df-99a6-46de-8c16-3e5a899157ae,Veeva,Senior Data Analyst,senior,2026-11-19,2026-11-19,Data analyst,True,,5,not_stated,,,,not_stated,False
+lever:veeva:6f4f761a-4850-4d45-8bd2-d693a33e5f26,Veeva,Account Partner - Marketing Analytics,unspecified,2026-11-19,2026-11-19,Data analyst,False,,3,bachelors,,80000,300000,remote,False
+lever:veeva:70825ca5-2c1c-450b-b3ab-496357897968,Veeva,Account Partner - Marketing Analytics,unspecified,2026-11-19,2026-11-19,Data analyst,False,,3,bachelors,,80000,300000,remote,False
+lever:veeva:71fcade2-d6c8-446b-beb7-ffd6875598b6,Veeva,Analytics Engineer - OpenData EMEA (Remote),unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,4,not_stated,,,,not_stated,False
+lever:veeva:a04eda9e-a675-4af8-a4ff-ffc177f99876,Veeva,Analytics Engineer - OpenData EMEA (Remote),unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,4,not_stated,,,,not_stated,False
+lever:veeva:ab585a9c-1126-48e2-b4c8-51e808ba5504,Veeva,Data Scientist - Analytics Business Consulting,unspecified,2026-11-19,2026-11-19,Data scientist,False,,2,phd,,,,not_stated,False
+lever:veeva:b26fc3c4-e72d-4974-8c4a-3b3e8d59c4cf,Veeva,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,5,masters,,95000,175000,remote,False
+lever:veeva:b4422f94-b4d5-4ba8-bb08-da1b2c9a77f5,Veeva,Product Expert - Marketing Analytics,unspecified,2026-11-19,2026-11-19,Data analyst,False,,5,not_stated,,55000,175000,remote,False
+lever:veeva:c36c9d3b-fa88-4f43-87f9-ec32d53fc5f9,Veeva,Data Analyst - Pioneer,unspecified,2026-11-19,2026-11-19,Data analyst,False,,3,bachelors,,,,not_stated,False
+lever:veeva:c7683352-8cf7-4c19-8e7a-31bd0a248491,Veeva,Global Data Science Lead,senior,2026-11-19,2026-11-19,Data scientist,True,,5,phd,,120000,250000,remote,True
+lever:veeva:cb9d2c5b-1c93-45fb-bea1-e9d16002b878,Veeva,Head of Data Analytics - Veeva Ostro,senior,2026-11-19,2026-11-19,Data analyst,True,,10,masters,,200000,300000,not_stated,False
+lever:veeva:dc0b5a84-05ac-4ff4-941b-01cef16048f2,Veeva,Analytics Engineer - OpenData EMEA (Remote),unspecified,2026-11-19,2026-11-19,Analytics engineer,False,,4,not_stated,,,,not_stated,False
+lever:veeva:e314c65f-11aa-44a9-b078-3253eeadd9ef,Veeva,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,5,masters,,95000,175000,remote,False
+lever:veeva:e38ab928-18d3-4907-901e-e3dc889aab1c,Veeva,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,5,masters,,95000,175000,not_stated,False
+lever:veeva:ed458e3b-7bc8-4392-9c11-e85b697371f4,Veeva,Account Partner - Marketing Analytics,unspecified,2026-11-19,2026-11-19,Data analyst,False,,3,bachelors,,80000,300000,remote,False
+lever:wealthfront:367b310e-0aa2-4eb2-9587-908069ab099d,Wealthfront,"Data Scientist, Marketing",unspecified,2026-11-19,2026-11-19,Data scientist,False,,4,masters,,164000,211000,not_stated,False
+lever:wealthfront:c90dc246-578c-42a0-a322-6400f47e97dc,Wealthfront,"Senior Data Scientist, Home Lending",senior,2026-11-19,2026-11-19,Data scientist,True,,6,masters,,185000,211000,not_stated,False
+lever:zoox:17b2714f-5454-48a4-bb76-d14157575498,Zoox,"Lead Analytics Engineer – Enterprise, Data & AI",senior,2026-11-19,2026-11-19,Analytics engineer,True,,2,not_stated,,,,not_stated,True
+lever:zoox:254559af-8372-403b-8220-9b49af400361,Zoox,"Data Scientist, Fleet Orchestration Algorithms",unspecified,2026-11-19,2026-11-19,Data scientist,False,,2,phd,,,,not_stated,False
+lever:zoox:51838a63-2dde-44dc-9c3e-757f35b9690f,Zoox,Contract Student Worker - Data Scientist,unspecified,2026-11-19,2026-11-19,Data scientist,False,,,bachelors,,,,onsite,True
+lever:zoox:5e03b357-0cc1-4194-9488-14f85044f4f9,Zoox,Contract  Student Worker - Data Analyst (Part-time),unspecified,2026-11-19,2026-11-19,Data analyst,False,,,bachelors,,,,onsite,False
+lever:zoox:62ba74a7-862e-4561-904b-075f3b4c8a7b,Zoox,Senior Data Scientist,senior,2026-11-19,2026-11-19,Data scientist,True,,3,masters,,,,not_stated,True
+lever:zoox:87877cf4-3ac8-45d5-90fb-2ef7f223c068,Zoox,Data Scientist - Perception Verification and Validation,unspecified,2026-11-19,2026-11-19,Data scientist,False,,,masters,,,,not_stated,True
+lever:zoox:acaafc9a-486d-4045-80d7-12b09e39330e,Zoox,Data Scientist - Behavior Evaluation,unspecified,2026-11-19,2026-11-19,Data scientist,False,,8,masters,,,,not_stated,False
+lever:zoox:c6d372ce-1203-4d34-bd3e-f637e7d23483,Zoox,Contract Student Worker - Data Scientist (20 hrs wk),unspecified,2026-11-19,2026-11-19,Data scientist,False,,,bachelors,,,,onsite,False
